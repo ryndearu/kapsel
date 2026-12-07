@@ -38,7 +38,6 @@
   const api = {
     // queue items are {t, a}; sub overrides the artist line for albums and mixes
     play(queue, i = 0) { P.queue = queue; P.i = i; load(queue[i]); setOn(true); },
-    one(item) { P.queue = []; P.i = -1; load(item); setOn(true); },
     toggle() { if (P.now) setOn(!P.on); },
     step(d) {
       if (!P.queue.length) { P.t = 0; render(); return; }

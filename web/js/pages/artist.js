@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { esc, num, pct, icon, hue, initials, sig } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   let byArtist = null;
 
   function tracksOf(a) {

@@ -2,8 +2,8 @@
 (function () {
   const K = window.KAPSEL;
   const { $, esc, num, int, CLASS_SHORT } = K.u;
-  const t = (k, v) => K.t(k, v);
-  const CLS = ["negative", "low", "mid", "high"];
+  const { t } = K;
+  const CLS = K.mlp.CLASSES;
   let pick = 1;
 
   const vec = (v, d = 3) => `<code class="vec">[${v.map((x) => num(x, d)).join(", ")}]</code>`;

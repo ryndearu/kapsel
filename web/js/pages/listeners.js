@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { $, esc, icon } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   const PAGE = 60;
   const st = { q: "", only: true, sort: "events", shown: PAGE };
 

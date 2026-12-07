@@ -36,8 +36,7 @@
       subs.forEach((f) => f(lang));
     },
     onChange(f) { subs.push(f); },
-    apply,
-    missing
+    apply
   };
   K.t = t;
 })();

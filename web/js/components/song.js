@@ -1,8 +1,8 @@
 // Song cards and track rows. Songs from the engine carry j (catalog index), s (S score), l (levels), ev (real outcome).
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
-  const { esc, num, cover, icon, artistHref, CLASS_SHORT } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { esc, num, cover, icon, artistHref, hue, initials, CLASS_SHORT } = K.u;
+  const { t } = K;
 
   const kind = (s) => t(s.k ? "song.kind.known" : "song.kind.new");
   const at = (list, i) => `data-list="${list}" data-i="${i}"`;
@@ -39,5 +39,10 @@
 
   const levels = (l) => `<span class="lv" title="${esc(t("song.levels"))}">${l.map((v) => `<i data-v="${v}">${v}</i>`).join("")}</span>`;
 
-  K.song = { card, row, outcome, scoreBar, levels, kind };
+  const artist = (name, sub) => `<a class="artist" href="${artistHref(name)}"><span class="cover" style="--h:${hue(name)}" aria-hidden="true">${esc(initials(name))}</span><b>${esc(name)}</b><small>${esc(sub)}</small></a>`;
+  // u is a K.db.users row: [id, gender, age, country, nProfile, nEvents, trained]
+  const listener = (u) => `<button class="listener" type="button" data-act="switch-user" data-user="${u[0]}"><span class="avatar avatar--lg">${u[0].slice(-3)}</span><b>${u[0]}</b><small>${esc(u[3] || "–")} · ${t("n.new", { n: u[5] })}</small></button>`;
+  const scrollNav = () => `<div class="shelf__nav"><button class="icon-btn" type="button" data-act="scroll" data-d="-1" aria-label="${esc(t("scroll.left"))}">${icon("left")}</button><button class="icon-btn" type="button" data-act="scroll" data-d="1" aria-label="${esc(t("scroll.right"))}">${icon("right")}</button></div>`;
+
+  K.song = { card, row, outcome, scoreBar, levels, kind, artist, listener, scrollNav };
 })();

@@ -11,7 +11,7 @@ Open `index.html` directly (works over `file://`) or serve the folder with any s
 | `#/` | Recommendations for the chosen listener: the whole catalog they haven't heard, ranked by S |
 | `#/evaluasi` | That listener's real discovery events with true labels, plus NDCG@3, P@3, AUC and accuracy vs. random |
 | `#/cara-kerja` | Method, live forward pass with level sliders, the slides' hand calculation (user_000476), overall results |
-| `#/pendengar` | All 992 Last.fm-1K listeners; pick one |
+| `#/pendengar` | All 992 Last.fm-1K listeners; pick one. "Random" picks only the 463 listeners with discovery events unless the "include listeners without new songs" toggle is on (also in the account menu) |
 | `#/jelajahi`, `#/pustaka`, `#/playlist/:id`, `#/artis/:name`, `#/cari?q=`, `#/profil` | App pages, scored for the current listener |
 
 ## Language
@@ -22,6 +22,8 @@ The ID/EN switch sits in the top bar and is saved in localStorage. All UI text l
 - Streams the Zenodo archive and reruns the notebook pipeline (`docs/kapsel-demo-lastfm-1k.ipynb`): windows, labels, profile, levels, and split.
 - Trains `mlp-artist-emb` with seed 42.
 - Checks the result against `docs/kaggle/discovery_events.csv.gz`. Every test event matches.
+
+`.venv/` and `.cache/` are git-ignored; recreate them with:
 
 ```sh
 python3 -m venv .venv && .venv/bin/pip install numpy pandas
@@ -60,7 +62,7 @@ web/
 │   ├── components/       Reusable UI pieces
 │   │   ├── ui.js         Click dispatcher (data-act), song list registry, toast, loading/empty states
 │   │   ├── shell.js      Sidebar playlists, account menu, search box, player bar
-│   │   ├── song.js       Song card, track row, score bar, level boxes, outcome badge
+│   │   ├── song.js       Song card, track row, artist tile, listener card, scroll buttons, level boxes
 │   │   ├── why-panel.js  "Why this song?" panel: signals, probabilities, score, real outcome
 │   │   ├── song-menu.js  ⋯ menu on a track: add to playlist, open artist, remove
 │   │   ├── trace.js      Step-by-step forward pass with level sliders (method page)

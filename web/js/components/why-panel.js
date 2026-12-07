@@ -2,8 +2,8 @@
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
   const { $, $$, esc, num, int, pct, cover, icon, artistHref, sig, classLong, CLASS_SHORT } = K.u;
-  const t = (k, v) => K.t(k, v);
-  const CLS = ["negative", "low", "mid", "high"];
+  const { t } = K;
+  const CLS = K.mlp.CLASSES;
   let openJ = null, opener = null;
 
   function rawText(f, tr) {

@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { $ } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   const P = K.pages;
   const app = (K.app = { listener: null });
 

@@ -1,7 +1,7 @@
 (function () {
   const K = window.KAPSEL;
-  const { $, $$, esc, num, int, pct, icon, cover, greet, artistHref, initials } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { $, $$, esc, num, int, pct, icon, cover, greet, artistHref } = K.u;
+  const { t } = K;
   const PAGE = 40;
   const FILTERS = ["all", "new", "known", "tested"];
   const pass = (f, s) => f === "all" || (f === "new" && !s.k) || (f === "known" && s.k) || (f === "tested" && s.ev);
@@ -66,14 +66,14 @@
             <h2 id="disc-h">${t("home.disc.h")}</h2>
             <p class="shelf__sub">${t("home.disc.sub")}</p>
           </div>
-          <div class="shelf__nav"><button class="icon-btn" type="button" data-act="scroll" data-d="-1" aria-label="${esc(t("scroll.left"))}">${icon("left")}</button><button class="icon-btn" type="button" data-act="scroll" data-d="1" aria-label="${esc(t("scroll.right"))}">${icon("right")}</button></div>
+          ${K.song.scrollNav()}
         </div>
         <div class="row row--disc" id="disc"></div>
       </section>
 
       ${top.length ? `<section class="shelf" aria-labelledby="art-h">
         <div class="shelf__head"><h2 id="art-h">${t("home.fav")}</h2><a class="more" href="#/profil">${t("profile.see")}</a></div>
-        <div class="row row--artists">${top.map((a) => `<a class="artist" href="${artistHref(a.name)}"><span class="cover" style="--h:${K.u.hue(a.name)}" aria-hidden="true">${esc(initials(a.name))}</span><b>${esc(a.name)}</b><small>${t("share", { p: pct(a.f, 1) })}</small></a>`).join("")}</div>
+        <div class="row row--artists">${top.map((a) => K.song.artist(a.name, t("share", { p: pct(a.f, 1) }))).join("")}</div>
       </section>` : ""}
 
       <section class="shelf" aria-labelledby="new-h">

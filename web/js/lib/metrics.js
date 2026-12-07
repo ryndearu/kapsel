@@ -23,5 +23,5 @@
   const accuracy = (songs) => songs.filter((s) => s.pred === s.c).length / songs.length;
   const all = (songs) => ({ ndcg3: ndcg(songs), p3: precision(songs), auc: auc(songs) });
 
-  K.metrics = { GRADE, ndcg, precision, auc, accuracy, all, byScore };
+  K.metrics = { ndcg, precision, auc, accuracy, all };
 })();

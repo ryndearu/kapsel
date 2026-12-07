@@ -2,8 +2,8 @@
 (function () {
   const K = window.KAPSEL;
   const { $, esc, num, pct, sig, CLASS_SHORT, artistHref } = K.u;
-  const t = (k, v) => K.t(k, v);
-  const CLS = ["negative", "low", "mid", "high"];
+  const { t } = K;
+  const CLS = K.mlp.CLASSES;
   const FEAT = ["pop", "bla", "affinity", "release"];
   let j = null, lv = null;
 

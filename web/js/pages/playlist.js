@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { esc, num, icon, cover } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
 
   const resolve = (L, ref) => (ref.j != null && ref.j < K.db.catalog.t.length ? L.song(ref.j) : { t: ref.t, a: ref.a });
 

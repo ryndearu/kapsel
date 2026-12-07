@@ -2,7 +2,7 @@
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
   const { esc, icon, artistHref } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   let el = null, song = null, anchor = null;
 
   function close() {

@@ -1,8 +1,8 @@
 // Jelajahi: other ways into the catalog, all scored for the current listener.
 (function () {
   const K = window.KAPSEL;
-  const { esc, int, icon, artistHref, initials, hue } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { esc, int, icon } = K.u;
+  const { t } = K;
 
   function render(main, params, L) {
     const db = K.db;
@@ -19,7 +19,7 @@
     const pickOthers = others.filter((_, i) => i % Math.max(1, Math.floor(others.length / 12)) === 0).slice(0, 12);
 
     const shelf = (id, title, sub, list) => list.length ? `<section class="shelf"><div class="shelf__head"><div><h2>${title}</h2><p class="shelf__sub">${sub}</p></div>
-      <div class="shelf__nav"><button class="icon-btn" type="button" data-act="scroll" data-d="-1" aria-label="${esc(t("scroll.left"))}">${icon("left")}</button><button class="icon-btn" type="button" data-act="scroll" data-d="1" aria-label="${esc(t("scroll.right"))}">${icon("right")}</button></div></div>
+      ${K.song.scrollNav()}</div>
       <div class="row row--disc">${list.map((s, i) => K.song.card(s, id, i, { rank: false })).join("")}</div></section>` : "";
 
     main.innerHTML = `
@@ -34,9 +34,9 @@
       ${shelf("x-known", t("ex.known"), t("ex.known.sub"), known)}
       ${shelf("x-recent", t("ex.recent"), t("ex.recent.sub"), recent)}
       <section class="shelf"><div class="shelf__head"><div><h2>${t("ex.pop")}</h2><p class="shelf__sub">${t("ex.pop.sub")}</p></div></div>
-        <div class="row row--artists">${byPop.map(([p, a]) => { const n = db.artists.n[a]; return `<a class="artist" href="${artistHref(n)}"><span class="cover" style="--h:${hue(n)}" aria-hidden="true">${esc(initials(n))}</span><b>${esc(n)}</b><small>${t("n.listeners", { n: p })}${L.prof.has(a) ? " · " + t("known") : ""}</small></a>`; }).join("")}</div></section>
+        <div class="row row--artists">${byPop.map(([p, a]) => K.song.artist(db.artists.n[a], t("n.listeners", { n: p }) + (L.prof.has(a) ? " · " + t("known") : ""))).join("")}</div></section>
       <section class="shelf"><div class="shelf__head"><div><h2>${t("ex.others")}</h2><p class="shelf__sub">${t("ex.others.sub")}</p></div><a class="more" href="#/pendengar">${t("ex.others.all")}</a></div>
-        <div class="listeners">${pickOthers.map((u) => `<button class="listener" type="button" data-act="switch-user" data-user="${u[0]}"><span class="avatar avatar--lg">${u[0].slice(-3)}</span><b>${u[0]}</b><small>${esc(u[3] || "–")} · ${t("n.new", { n: u[5] })}</small></button>`).join("")}</div></section>`;
+        <div class="listeners">${pickOthers.map(K.song.listener).join("")}</div></section>`;
   }
 
   K.pages = K.pages || {};

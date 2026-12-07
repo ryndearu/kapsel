@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { esc, num, int, pct, signed, icon } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   const SIGNAL = { pop: "Artist popularity", bla: "BLA", affinity: "Artist affinity", release: "Release date" };
 
   function timeline() {

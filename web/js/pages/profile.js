@@ -2,7 +2,7 @@
 (function () {
   const K = window.KAPSEL;
   const { esc, num, int, pct, icon, artistHref } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   const PAGE = 50;
   let shown = PAGE;
 

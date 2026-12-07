@@ -212,10 +212,12 @@ All CIs contain 0, so the contribution of individual features is **not proven**.
 ## Prototype web app — Putarra (`web/`)
 The last stage: a streaming-style web app, built from the `p1/` design, that runs the method on the **full Last.fm-1K**.
 
+**Repo:** https://github.com/ryndearu/kapsel (private). Git-ignored: `.venv/`, `.cache/` (the 642 MB archive), `.agents/`, `.claude/`.
+
 **Open:** `web/index.html` (also works via `file://`). The root `index.html` only redirects there. No build step and no server needed. Only `web/` is needed at runtime.
 
 **What it does**
-- **All 992 listeners can be switched in.** Home ranks every catalog song the listener hasn't heard (29,784 songs from 8,289 artists) by S, live in the browser.
+- **All 992 listeners can be switched in.** "Random listener" picks only the 463 listeners with discovery events, unless a toggle (account menu and the Listener page) includes the rest. Home ranks every catalog song the listener hasn't heard (29,784 songs from 8,289 artists) by S, live in the browser.
 - **Evaluation (`#/evaluasi`):** the listener's real discovery events with true classes, plus NDCG@3, P@3, AUC and accuracy against random. It can be filtered to test data only.
 - **How it works (`#/cara-kerja`):**
   - the method and the four signals

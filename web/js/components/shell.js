@@ -2,7 +2,7 @@
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
   const { $, $$, esc, icon, cover } = K.u;
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
 
   function sidebar() {
     const pls = K.store.playlists();

@@ -2,8 +2,8 @@
 (function () {
   const K = window.KAPSEL;
   const { $, esc, num, pct, icon, CLASS_SHORT } = K.u;
-  const t = (k, v) => K.t(k, v);
-  const CLS = ["negative", "low", "mid", "high"];
+  const { t } = K;
+  const CLS = K.mlp.CLASSES;
   let scope = "all";
 
   // expected value of a ranking metric under random order, from seeded shuffles

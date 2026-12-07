@@ -4,15 +4,12 @@
   const K = (window.KAPSEL = window.KAPSEL || {});
   const users = new Map();
   const waiting = new Map();
-  let ready;
-  const dbReady = new Promise((res) => { ready = res; });
 
   K.gotDb = (d) => {
     d.userIndex = new Map(d.users.map((u, i) => [u[0], i]));
     d.artistByName = new Map(d.artists.n.map((n, i) => [n, i]));
     d.dayToDate = (day) => new Date((d.epoch0 + day * 86400) * 1000);
     K.db = d;
-    ready(d);
   };
   K.gotUser = (u) => {
     users.set(u.id, u);
@@ -28,12 +25,11 @@
   }
 
   K.data = {
-    ready: dbReady,
     meta(id) {
       const i = K.db.userIndex.get(id);
       if (i == null) return null;
-      const [uid, gender, age, country, nProfile, nEvents, trained] = K.db.users[i];
-      return { id: uid, gender, age, country, nProfile, nEvents, trained: !!trained };
+      const [uid, gender, age, country, , , trained] = K.db.users[i];
+      return { id: uid, gender, age, country, trained: !!trained };
     },
     user(id) {
       if (users.has(id)) return Promise.resolve(users.get(id));
@@ -42,7 +38,7 @@
       const p = new Promise((a, b) => { res = a; rej = b; });
       waiting.set(id, { p, res });
       const s = load(`data/u/${encodeURIComponent(id)}.js`);
-      s.onerror = () => { waiting.delete(id); rej(new Error("Data pendengar tidak ditemukan: " + id)); };
+      s.onerror = () => { waiting.delete(id); rej(new Error("listener data not found: " + id)); };
       document.head.appendChild(s);
       return p;
     }

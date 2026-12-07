@@ -1,6 +1,6 @@
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
-  const t = (k, v) => K.t(k, v);
+  const { t } = K;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -16,7 +16,6 @@
   }
   const initials = (name) => name.split(/\s+/).filter((w) => !/^(the|&)$/i.test(w)).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
   const icon = (id) => `<svg><use href="#i-${id}"/></svg>`;
-  const songKey = (s) => s.a + "\u0001" + s.t;
   const artistHref = (a) => "#/artis/" + encodeURIComponent(a);
   function greet() { const h = new Date().getHours(); return t(h < 11 ? "greet.morning" : h < 15 ? "greet.noon" : h < 18 ? "greet.afternoon" : "greet.evening"); }
 
@@ -25,5 +24,5 @@
   // the four familiarity signals, in model input order: [name, plain description]
   const sig = () => ["pop", "bla", "aff", "rel"].map((k) => [t(`sig.${k}`), t(`sig.${k}.desc`)]);
 
-  K.u = { $, $$, esc, num, int, pct, signed, hash, hue, cover, initials, icon, songKey, artistHref, greet, CLASS_SHORT, classLong, sig };
+  K.u = { $, $$, esc, num, int, pct, signed, hash, hue, cover, initials, icon, artistHref, greet, CLASS_SHORT, classLong, sig };
 })();
