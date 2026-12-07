@@ -231,7 +231,11 @@ code { font-family: var(--mono); font-size: 12px; }
 .lvl { display: flex; align-items: center; gap: 10px; }
 .lvl input { width: 110px; accent-color: var(--accent); }
 .lvl b { font-family: var(--mono); }
-.lvl s { color: var(--muted); font: 12px var(--mono); }
+.tbl--levels .lvl input { flex-grow: 1; }
+.tbl .lvl-head { padding-top: 4px; padding-bottom: 4px; }
+.lvl-head .icon-btn { width: 24px; height: 24px; margin-left: 6px; vertical-align: middle; color: var(--ink); }
+.lvl-head .icon-btn svg { width: 16px; height: 16px; fill: currentColor; }
+.lvl-head .icon-btn:disabled { opacity: .35; cursor: default; background: none; transform: none; }
 .bigS { display: flex; align-items: baseline; gap: 14px; }
 .bigS b { font: 500 44px/1 var(--mono); color: var(--accent); }
 .bigS span { color: var(--muted); font-size: 13px; }

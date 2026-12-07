@@ -240,6 +240,7 @@ Urutan kerja dari awal sampai akhir, termasuk masalah yang muncul dan cara menga
   - Timeline lebih lega di desktop dan tersusun vertikal di HP.
   - Di HP, isi bagian "Coba hitung" tidak lagi terpotong; tabel yang lebar bisa digeser di dalam kotaknya.
   - Heatmap Hidden layer sekarang selebar kotaknya (sebelumnya maksimal 640 px) dan barisnya lebih tinggi.
+  - Di tabel level, slider memanjang sampai tepi kanan. Angka level asli di samping slider dihapus; sebagai gantinya ada ikon reset (↺) di samping tulisan "Level".
 - Bug data ditemukan dari screenshot halaman Evaluation.
   - Masalahnya: "Hanya test data" selalu 0, karena script hanya menyimpan huruf pertama pembagian data, sedangkan "train" dan "test" sama-sama berawalan "t".
   - Script diperbaiki dan data dibuat ulang. Hasilnya 6.767 test, 21.657 training, dan 5.414 validation, cocok dengan notebook.

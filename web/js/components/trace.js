@@ -41,11 +41,10 @@
       <ol class="steps">
         <li><h4>${t("trace.s1")}</h4>
           <p>${t("trace.s1.p")}</p>
-          <div class="table-wrap"><table class="tbl tbl--tight"><thead><tr><th>Signal</th><th>${t("trace.value")}</th><th>${t("trace.cuts")}</th><th>Level</th></tr></thead><tbody>
+          <div class="table-wrap"><table class="tbl tbl--tight tbl--levels"><thead><tr><th>Signal</th><th>${t("trace.value")}</th><th>${t("trace.cuts")}</th><th class="lvl-head">Level <button class="icon-btn" type="button" data-act="trace-reset" aria-label="${t("trace.reset")}" title="${t("trace.reset")}"${changed ? "" : " disabled"}>${K.u.icon("reset")}</button></th></tr></thead><tbody>
           ${sig().map(([n], f) => `<tr><td>${n}</td><td class="mono">${rawCell(f, base)}</td><td class="mono small">${cutsCell(f)}</td>
-            <td><label class="lvl"><input type="range" min="1" max="5" step="1" value="${tr.l[f]}" data-f="${f}" aria-label="Level ${esc(n)}"><b>${tr.l[f]}</b>${tr.l[f] !== base.l[f] ? `<s>${base.l[f]}</s>` : ""}</label></td></tr>`).join("")}
-          </tbody></table></div>
-          ${changed ? `<button class="btn" type="button" data-act="trace-reset">${t("trace.reset")}</button>` : ""}</li>
+            <td><label class="lvl"><input type="range" min="1" max="5" step="1" value="${tr.l[f]}" data-f="${f}" aria-label="Level ${esc(n)}"><b>${tr.l[f]}</b></label></td></tr>`).join("")}
+          </tbody></table></div></li>
 
         <li><h4>${t("trace.s2", { n: tr.x.length })}</h4>
           <p>${t("trace.s2.p", { d: M.d })}</p>
