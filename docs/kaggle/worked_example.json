@@ -1,0 +1,2269 @@
+{
+ "uid": 469,
+ "T0_day": 1504.999849537037,
+ "cuts": {
+  "pop": [
+   1.0,
+   8.0,
+   26.0,
+   71.0
+  ],
+  "bla": [
+   -0.3378522843446315,
+   0.9041318568105778,
+   1.9970157297946574
+  ],
+  "affinity": [
+   0.0017197437409777194,
+   0.005532953422516584,
+   0.01733333244919777
+  ],
+  "release": [
+   139.74280092592593,
+   551.8325833333333,
+   1262.656962962963,
+   1511.5475092592592
+  ]
+ },
+ "user_all_events": [
+  {
+   "item_id": 100189,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "The Rockafeller Skank",
+   "artist_name": "Fatboy Slim"
+  },
+  {
+   "item_id": 885502,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "O Mundo \u00c9 B\u00e3o Sebasti\u00e3o",
+   "artist_name": "Nando Reis & Os Infernais"
+  },
+  {
+   "item_id": 414037,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Testimonio",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 885526,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Marvin",
+   "artist_name": "Nando Reis"
+  },
+  {
+   "item_id": 885533,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Me Usa",
+   "artist_name": "Bonde Do Tigr\u00e3o"
+  },
+  {
+   "item_id": 354487,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "What'S On Your Mind",
+   "artist_name": "Information Society"
+  },
+  {
+   "item_id": 69201,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Staring At The Sun",
+   "artist_name": "The Offspring"
+  },
+  {
+   "item_id": 414785,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Habana",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 278544,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Canto Para Elewa Y Chang\u00f3",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 131309,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Madre",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 624219,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Una P\u00e1gina Doblada",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 410988,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Guajiro",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 514650,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Atenci\u00f3n",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 207290,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Trouble",
+   "artist_name": "Shampoo"
+  },
+  {
+   "item_id": 52906,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Always On My Mind",
+   "artist_name": "Pet Shop Boys"
+  },
+  {
+   "item_id": 677074,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "La Calle",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 513271,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Naci Orishas",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 514394,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "1.9.9.9.",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 272058,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Mickey [December 1982]",
+   "artist_name": "Toni Basil"
+  },
+  {
+   "item_id": 411483,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Mujer",
+   "artist_name": "Orishas"
+  },
+  {
+   "item_id": 66586,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "Mercedes Benz",
+   "artist_name": "Janis Joplin"
+  },
+  {
+   "item_id": 53928,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "All That She Wants",
+   "artist_name": "Ace Of Base"
+  },
+  {
+   "item_id": 417228,
+   "count": 1,
+   "cls": "negative",
+   "track_name": "How Do You Do",
+   "artist_name": "Roxette"
+  },
+  {
+   "item_id": 885507,
+   "count": 2,
+   "cls": "low",
+   "track_name": "As Coisas T\u00e3o Mais Lindas",
+   "artist_name": "Nando Reis"
+  },
+  {
+   "item_id": 274736,
+   "count": 2,
+   "cls": "low",
+   "track_name": "Time After Time [June 1984]",
+   "artist_name": "Cyndi Lauper"
+  },
+  {
+   "item_id": 148332,
+   "count": 3,
+   "cls": "low",
+   "track_name": "Candy",
+   "artist_name": "Iggy Pop"
+  },
+  {
+   "item_id": 60142,
+   "count": 3,
+   "cls": "low",
+   "track_name": "Dude Looks Like A Lady",
+   "artist_name": "Aerosmith"
+  },
+  {
+   "item_id": 885537,
+   "count": 3,
+   "cls": "low",
+   "track_name": "Sweet Home Alabama",
+   "artist_name": "Creedence Clearwater Revival"
+  },
+  {
+   "item_id": 274728,
+   "count": 3,
+   "cls": "low",
+   "track_name": "Dude Looks Like A Lady (Mix 1)",
+   "artist_name": "Aerosmith"
+  },
+  {
+   "item_id": 191456,
+   "count": 5,
+   "cls": "mid",
+   "track_name": "Im A Believer",
+   "artist_name": "The Monkees"
+  },
+  {
+   "item_id": 58700,
+   "count": 5,
+   "cls": "mid",
+   "track_name": "Praise You",
+   "artist_name": "Fatboy Slim"
+  },
+  {
+   "item_id": 630000,
+   "count": 6,
+   "cls": "high",
+   "track_name": "Bizarre Love Triangle",
+   "artist_name": "Jewel"
+  },
+  {
+   "item_id": 885510,
+   "count": 6,
+   "cls": "high",
+   "track_name": "Unbelievable",
+   "artist_name": "Soundtrack"
+  },
+  {
+   "item_id": 518780,
+   "count": 8,
+   "cls": "high",
+   "track_name": "How Bizzare",
+   "artist_name": "Omc"
+  },
+  {
+   "item_id": 885541,
+   "count": 11,
+   "cls": "high",
+   "track_name": "Emf - Unbelievable",
+   "artist_name": "Soundtrack"
+  },
+  {
+   "item_id": 70269,
+   "count": 12,
+   "cls": "high",
+   "track_name": "Hit Me With Your Best Shot",
+   "artist_name": "Pat Benatar"
+  }
+ ],
+ "profile": [
+  {
+   "uid": 469,
+   "artist_id": 30333,
+   "n": 493,
+   "first_day": 1346.9411,
+   "last_day": 1501.8466,
+   "sec": 118320.0,
+   "affinity": 0.12970000505447388,
+   "bla": 4.2362,
+   "t1": 3.1532,
+   "tn": 158.0588,
+   "artist_name": "Clube Do Balan\u00e7o"
+  },
+  {
+   "uid": 469,
+   "artist_id": 7978,
+   "n": 483,
+   "first_day": 1337.0709,
+   "last_day": 1497.8842,
+   "sec": 115920.0,
+   "affinity": 0.12710000574588776,
+   "bla": 4.1282,
+   "t1": 7.1156,
+   "tn": 167.9289,
+   "artist_name": "Amy Winehouse"
+  },
+  {
+   "uid": 469,
+   "artist_id": 48498,
+   "n": 370,
+   "first_day": 1428.7217,
+   "last_day": 1504.1718,
+   "sec": 88800.0,
+   "affinity": 0.09740000218153,
+   "bla": 4.3519,
+   "t1": 0.8281,
+   "tn": 76.2782,
+   "artist_name": "Eletrosamba"
+  },
+  {
+   "uid": 469,
+   "artist_id": 4374,
+   "n": 167,
+   "first_day": 1369.9363,
+   "last_day": 1497.9347,
+   "sec": 40080.0,
+   "affinity": 0.04390000179409981,
+   "bla": 3.1623,
+   "t1": 7.0651,
+   "tn": 135.0635,
+   "artist_name": "Aerosmith"
+  },
+  {
+   "uid": 469,
+   "artist_id": 52596,
+   "n": 156,
+   "first_day": 1428.7262,
+   "last_day": 1500.0446,
+   "sec": 37440.0,
+   "affinity": 0.041099999099969864,
+   "bla": 3.3581,
+   "t1": 4.9553,
+   "tn": 76.2736,
+   "artist_name": "Farufyno"
+  },
+  {
+   "uid": 469,
+   "artist_id": 89436,
+   "n": 114,
+   "first_day": 1326.017,
+   "last_day": 1464.6288,
+   "sec": 27360.0,
+   "affinity": 0.029999999329447746,
+   "bla": 2.4519,
+   "t1": 40.371,
+   "tn": 178.9829,
+   "artist_name": "Los Hermanos"
+  },
+  {
+   "uid": 469,
+   "artist_id": 70656,
+   "n": 112,
+   "first_day": 1323.7111,
+   "last_day": 1497.9415,
+   "sec": 26880.0,
+   "affinity": 0.029500000178813934,
+   "bla": 2.6495,
+   "t1": 7.0583,
+   "tn": 181.2887,
+   "artist_name": "Jack Johnson"
+  },
+  {
+   "uid": 469,
+   "artist_id": 127465,
+   "n": 110,
+   "first_day": 1409.875,
+   "last_day": 1504.1692,
+   "sec": 26400.0,
+   "affinity": 0.02889999933540821,
+   "bla": 3.0698,
+   "t1": 0.8307,
+   "tn": 95.1248,
+   "artist_name": "Sambasonics"
+  },
+  {
+   "uid": 469,
+   "artist_id": 108120,
+   "n": 97,
+   "first_day": 1409.8543,
+   "last_day": 1456.1094,
+   "sec": 23280.0,
+   "affinity": 0.025499999523162842,
+   "bla": 2.4517,
+   "t1": 48.8905,
+   "tn": 95.1456,
+   "artist_name": "Novos Baianos"
+  },
+  {
+   "uid": 469,
+   "artist_id": 149135,
+   "n": 96,
+   "first_day": 1323.8305,
+   "last_day": 1495.8341,
+   "sec": 23040.0,
+   "affinity": 0.025299999862909317,
+   "bla": 2.4727,
+   "t1": 9.1657,
+   "tn": 181.1694,
+   "artist_name": "The Kinks"
+  },
+  {
+   "uid": 469,
+   "artist_id": 146635,
+   "n": 91,
+   "first_day": 1331.9996,
+   "last_day": 1497.9139,
+   "sec": 21840.0,
+   "affinity": 0.023900000378489494,
+   "bla": 2.4645,
+   "t1": 7.0859,
+   "tn": 173.0003,
+   "artist_name": "The Doors"
+  },
+  {
+   "uid": 469,
+   "artist_id": 16107,
+   "n": 89,
+   "first_day": 1438.7204,
+   "last_day": 1493.9577,
+   "sec": 21360.0,
+   "affinity": 0.023399999365210533,
+   "bla": 2.7507,
+   "t1": 11.0421,
+   "tn": 66.2794,
+   "artist_name": "Ben Harper"
+  },
+  {
+   "uid": 469,
+   "artist_id": 108718,
+   "n": 67,
+   "first_day": 1345.7978,
+   "last_day": 1501.8491,
+   "sec": 16080.0,
+   "affinity": 0.01759999990463257,
+   "bla": 2.2757,
+   "t1": 3.1507,
+   "tn": 159.202,
+   "artist_name": "Oasis"
+  },
+  {
+   "uid": 469,
+   "artist_id": 104363,
+   "n": 64,
+   "first_day": 1335.0688,
+   "last_day": 1465.6507,
+   "sec": 15360.0,
+   "affinity": 0.01679999940097332,
+   "bla": 1.8999,
+   "t1": 39.3491,
+   "tn": 169.931,
+   "artist_name": "Nando Reis"
+  },
+  {
+   "uid": 469,
+   "artist_id": 74191,
+   "n": 63,
+   "first_day": 1334.0139,
+   "last_day": 1501.8557,
+   "sec": 15120.0,
+   "affinity": 0.016599999740719795,
+   "bla": 2.1877,
+   "t1": 3.1441,
+   "tn": 170.986,
+   "artist_name": "Jimi Hendrix"
+  },
+  {
+   "uid": 469,
+   "artist_id": 149198,
+   "n": 55,
+   "first_day": 1340.684,
+   "last_day": 1501.854,
+   "sec": 13200.0,
+   "affinity": 0.014499999582767487,
+   "bla": 2.0751,
+   "t1": 3.1458,
+   "tn": 164.3158,
+   "artist_name": "The Kooks"
+  },
+  {
+   "uid": 469,
+   "artist_id": 76789,
+   "n": 52,
+   "first_day": 1346.9325,
+   "last_day": 1500.0338,
+   "sec": 12480.0,
+   "affinity": 0.013700000010430813,
+   "bla": 1.9934,
+   "t1": 4.966,
+   "tn": 158.0674,
+   "artist_name": "Jorge Ben Jor"
+  },
+  {
+   "uid": 469,
+   "artist_id": 56912,
+   "n": 51,
+   "first_day": 1326.0368,
+   "last_day": 1460.9158,
+   "sec": 12240.0,
+   "affinity": 0.013399999588727951,
+   "bla": 1.6383,
+   "t1": 44.084,
+   "tn": 178.963,
+   "artist_name": "Funk Como Le Gusta"
+  },
+  {
+   "uid": 469,
+   "artist_id": 120140,
+   "n": 46,
+   "first_day": 1334.0422,
+   "last_day": 1444.737,
+   "sec": 11040.0,
+   "affinity": 0.01209999993443489,
+   "bla": 1.4924,
+   "t1": 60.2628,
+   "tn": 170.9577,
+   "artist_name": "Raimundos"
+  },
+  {
+   "uid": 469,
+   "artist_id": 118610,
+   "n": 43,
+   "first_day": 1455.786,
+   "last_day": 1473.884,
+   "sec": 10320.0,
+   "affinity": 0.011300000362098217,
+   "bla": 1.9242,
+   "t1": 31.1158,
+   "tn": 49.2139,
+   "artist_name": "Puddle Of Mudd"
+  },
+  {
+   "uid": 469,
+   "artist_id": 146133,
+   "n": 43,
+   "first_day": 1342.91,
+   "last_day": 1495.8507,
+   "sec": 10320.0,
+   "affinity": 0.011300000362098217,
+   "bla": 1.7337,
+   "t1": 9.1491,
+   "tn": 162.0899,
+   "artist_name": "The Cure"
+  },
+  {
+   "uid": 469,
+   "artist_id": 19232,
+   "n": 42,
+   "first_day": 1325.8707,
+   "last_day": 1495.829,
+   "sec": 10080.0,
+   "affinity": 0.011099999770522118,
+   "bla": 1.6727,
+   "t1": 9.1708,
+   "tn": 179.1292,
+   "artist_name": "Blink-182"
+  },
+  {
+   "uid": 469,
+   "artist_id": 108030,
+   "n": 42,
+   "first_day": 1334.9623,
+   "last_day": 1501.9294,
+   "sec": 10080.0,
+   "affinity": 0.011099999770522118,
+   "bla": 1.8106,
+   "t1": 3.0705,
+   "tn": 170.0375,
+   "artist_name": "Nouvelle Vague"
+  },
+  {
+   "uid": 469,
+   "artist_id": 52581,
+   "n": 41,
+   "first_day": 1428.7179,
+   "last_day": 1474.0041,
+   "sec": 9840.0,
+   "affinity": 0.01080000028014183,
+   "bla": 1.7533,
+   "t1": 30.9958,
+   "tn": 76.2819,
+   "artist_name": "Farofa Carioca"
+  },
+  {
+   "uid": 469,
+   "artist_id": 57829,
+   "n": 35,
+   "first_day": 1323.6923,
+   "last_day": 1463.6034,
+   "sec": 8400.0,
+   "affinity": 0.009200000204145908,
+   "bla": 1.2733,
+   "t1": 41.3965,
+   "tn": 181.3075,
+   "artist_name": "Garbage"
+  },
+  {
+   "uid": 469,
+   "artist_id": 77083,
+   "n": 35,
+   "first_day": 1324.8709,
+   "last_day": 1475.025,
+   "sec": 8400.0,
+   "affinity": 0.009200000204145908,
+   "bla": 1.3301,
+   "t1": 29.9748,
+   "tn": 180.129,
+   "artist_name": "Joss Stone"
+  },
+  {
+   "uid": 469,
+   "artist_id": 24282,
+   "n": 34,
+   "first_day": 1325.8812,
+   "last_day": 1496.0592,
+   "sec": 8160.0,
+   "affinity": 0.008899999782443047,
+   "bla": 1.4737,
+   "t1": 8.9406,
+   "tn": 179.1186,
+   "artist_name": "Cake"
+  },
+  {
+   "uid": 469,
+   "artist_id": 130251,
+   "n": 34,
+   "first_day": 1325.982,
+   "last_day": 1496.0489,
+   "sec": 8160.0,
+   "affinity": 0.008899999782443047,
+   "bla": 1.4738,
+   "t1": 8.9509,
+   "tn": 179.0179,
+   "artist_name": "Seu Jorge"
+  },
+  {
+   "uid": 469,
+   "artist_id": 144634,
+   "n": 34,
+   "first_day": 1334.0708,
+   "last_day": 1493.939,
+   "sec": 8160.0,
+   "affinity": 0.008899999782443047,
+   "bla": 1.4644,
+   "t1": 11.0608,
+   "tn": 170.9291,
+   "artist_name": "The Beatles"
+  },
+  {
+   "uid": 469,
+   "artist_id": 144273,
+   "n": 31,
+   "first_day": 1455.9737,
+   "last_day": 1493.992,
+   "sec": 7440.0,
+   "affinity": 0.008200000040233135,
+   "bla": 1.8108,
+   "t1": 11.0079,
+   "tn": 49.0261,
+   "artist_name": "The Archies"
+  },
+  {
+   "uid": 469,
+   "artist_id": 79439,
+   "n": 29,
+   "first_day": 1355.6999,
+   "last_day": 1497.8967,
+   "sec": 6960.0,
+   "affinity": 0.007600000128149986,
+   "bla": 1.4201,
+   "t1": 7.1031,
+   "tn": 149.2999,
+   "artist_name": "Kasabian"
+  },
+  {
+   "uid": 469,
+   "artist_id": 10678,
+   "n": 28,
+   "first_day": 1344.8536,
+   "last_day": 1495.9912,
+   "sec": 6720.0,
+   "affinity": 0.007400000002235174,
+   "bla": 1.3303,
+   "t1": 9.0086,
+   "tn": 160.1462,
+   "artist_name": "Arctic Monkeys"
+  },
+  {
+   "uid": 469,
+   "artist_id": 33763,
+   "n": 22,
+   "first_day": 1336.9975,
+   "last_day": 1447.7177,
+   "sec": 5280.0,
+   "affinity": 0.005799999926239252,
+   "bla": 0.7784,
+   "t1": 57.2822,
+   "tn": 168.0024,
+   "artist_name": "C\u00e1ssia Eller"
+  },
+  {
+   "uid": 469,
+   "artist_id": 103891,
+   "n": 22,
+   "first_day": 1325.998,
+   "last_day": 1459.7251,
+   "sec": 5280.0,
+   "affinity": 0.005799999926239252,
+   "bla": 0.8053,
+   "t1": 45.2747,
+   "tn": 179.0019,
+   "artist_name": "M\u00f3veis Coloniais De Acaju"
+  },
+  {
+   "uid": 469,
+   "artist_id": 24115,
+   "n": 21,
+   "first_day": 1326.0685,
+   "last_day": 1495.9637,
+   "sec": 5040.0,
+   "affinity": 0.005499999970197678,
+   "bla": 1.0204,
+   "t1": 9.0361,
+   "tn": 178.9314,
+   "artist_name": "Cachorro Grande"
+  },
+  {
+   "uid": 469,
+   "artist_id": 50844,
+   "n": 20,
+   "first_day": 1462.6608,
+   "last_day": 1495.9884,
+   "sec": 4800.0,
+   "affinity": 0.0052999998442828655,
+   "bla": 1.4654,
+   "t1": 9.0115,
+   "tn": 42.339,
+   "artist_name": "Estelle"
+  },
+  {
+   "uid": 469,
+   "artist_id": 71913,
+   "n": 20,
+   "first_day": 1333.9999,
+   "last_day": 1497.9089,
+   "sec": 4800.0,
+   "affinity": 0.0052999998442828655,
+   "bla": 1.026,
+   "t1": 7.0909,
+   "tn": 170.9999,
+   "artist_name": "Janis Joplin"
+  },
+  {
+   "uid": 469,
+   "artist_id": 116137,
+   "n": 19,
+   "first_day": 1338.8887,
+   "last_day": 1497.9008,
+   "sec": 4560.0,
+   "affinity": 0.004999999888241291,
+   "bla": 0.9895,
+   "t1": 7.0991,
+   "tn": 166.1111,
+   "artist_name": "Pixies"
+  },
+  {
+   "uid": 469,
+   "artist_id": 24116,
+   "n": 18,
+   "first_day": 1438.7176,
+   "last_day": 1459.7509,
+   "sec": 4320.0,
+   "affinity": 0.004699999932199717,
+   "bla": 0.8901,
+   "t1": 45.249,
+   "tn": 66.2822,
+   "artist_name": "Cachorro Grande E Nando Reis"
+  },
+  {
+   "uid": 469,
+   "artist_id": 104365,
+   "n": 18,
+   "first_day": 1345.9862,
+   "last_day": 1462.6423,
+   "sec": 4320.0,
+   "affinity": 0.004699999932199717,
+   "bla": 0.6586,
+   "t1": 42.3576,
+   "tn": 159.0136,
+   "artist_name": "Nando Reis E Cachorro Grande"
+  },
+  {
+   "uid": 469,
+   "artist_id": 55747,
+   "n": 17,
+   "first_day": 1323.7058,
+   "last_day": 1362.7487,
+   "sec": 4080.0,
+   "affinity": 0.0044999998062849045,
+   "bla": 0.2957,
+   "t1": 142.2512,
+   "tn": 181.2941,
+   "artist_name": "Franz Ferdinand"
+  },
+  {
+   "uid": 469,
+   "artist_id": 93521,
+   "n": 16,
+   "first_day": 1442.7808,
+   "last_day": 1459.7123,
+   "sec": 3840.0,
+   "affinity": 0.00419999985024333,
+   "bla": 0.7889,
+   "t1": 45.2876,
+   "tn": 62.219,
+   "artist_name": "Marcelo D2"
+  },
+  {
+   "uid": 469,
+   "artist_id": 81714,
+   "n": 15,
+   "first_day": 1340.7206,
+   "last_day": 1463.6545,
+   "sec": 3600.0,
+   "affinity": 0.0038999998942017555,
+   "bla": 0.4764,
+   "t1": 41.3453,
+   "tn": 164.2793,
+   "artist_name": "Kings Of Leon"
+  },
+  {
+   "uid": 469,
+   "artist_id": 150787,
+   "n": 15,
+   "first_day": 1325.9741,
+   "last_day": 1494.0053,
+   "sec": 3600.0,
+   "affinity": 0.0038999998942017555,
+   "bla": 0.6824,
+   "t1": 10.9945,
+   "tn": 179.0257,
+   "artist_name": "The Offspring"
+  },
+  {
+   "uid": 469,
+   "artist_id": 139701,
+   "n": 14,
+   "first_day": 1355.7173,
+   "last_day": 1497.8938,
+   "sec": 3360.0,
+   "affinity": 0.003700000001117587,
+   "bla": 0.7524,
+   "t1": 7.1061,
+   "tn": 149.2825,
+   "artist_name": "Sugar Ray"
+  },
+  {
+   "uid": 469,
+   "artist_id": 129821,
+   "n": 13,
+   "first_day": 1345.0754,
+   "last_day": 1449.9079,
+   "sec": 3120.0,
+   "affinity": 0.0034000000450760126,
+   "bla": 0.2857,
+   "t1": 55.0919,
+   "tn": 159.9245,
+   "artist_name": "Semisonic"
+  },
+  {
+   "uid": 469,
+   "artist_id": 19345,
+   "n": 11,
+   "first_day": 1347.7428,
+   "last_day": 1455.7727,
+   "sec": 2640.0,
+   "affinity": 0.002899999963119626,
+   "bla": 0.1529,
+   "t1": 49.2271,
+   "tn": 157.257,
+   "artist_name": "Blondie"
+  },
+  {
+   "uid": 469,
+   "artist_id": 108121,
+   "n": 11,
+   "first_day": 1410.5967,
+   "last_day": 1426.9505,
+   "sec": 2640.0,
+   "affinity": 0.002899999963119626,
+   "bla": 0.1751,
+   "t1": 78.0493,
+   "tn": 94.4031,
+   "artist_name": "Novos Baianos E Marisa Monte"
+  },
+  {
+   "uid": 469,
+   "artist_id": 110636,
+   "n": 11,
+   "first_day": 1355.7417,
+   "last_day": 1494.0094,
+   "sec": 2640.0,
+   "affinity": 0.002899999963119626,
+   "bla": 0.4633,
+   "t1": 10.9904,
+   "tn": 149.2581,
+   "artist_name": "Os Mutantes"
+  },
+  {
+   "uid": 469,
+   "artist_id": 92697,
+   "n": 10,
+   "first_day": 1442.8003,
+   "last_day": 1462.1075,
+   "sec": 2400.0,
+   "affinity": 0.0026000000070780516,
+   "bla": 0.3362,
+   "t1": 42.8923,
+   "tn": 62.1996,
+   "artist_name": "Mallu Magalh\u00e3es"
+  },
+  {
+   "uid": 469,
+   "artist_id": 94410,
+   "n": 10,
+   "first_day": 1337.1131,
+   "last_day": 1341.8906,
+   "sec": 2400.0,
+   "affinity": 0.0026000000070780516,
+   "bla": -0.2511,
+   "t1": 163.1092,
+   "tn": 167.8868,
+   "artist_name": "Mark Ronson"
+  },
+  {
+   "uid": 469,
+   "artist_id": 33764,
+   "n": 9,
+   "first_day": 1337.0024,
+   "last_day": 1445.9067,
+   "sec": 2160.0,
+   "affinity": 0.002400000113993883,
+   "bla": -0.0999,
+   "t1": 59.0932,
+   "tn": 167.9975,
+   "artist_name": "C\u00e1ssia Eller E Nando Reis"
+  },
+  {
+   "uid": 469,
+   "artist_id": 101352,
+   "n": 9,
+   "first_day": 1428.752,
+   "last_day": 1459.7146,
+   "sec": 2160.0,
+   "affinity": 0.002400000113993883,
+   "bla": 0.1684,
+   "t1": 45.2852,
+   "tn": 76.2478,
+   "artist_name": "Monobloco"
+  },
+  {
+   "uid": 469,
+   "artist_id": 15859,
+   "n": 8,
+   "first_day": 1399.7951,
+   "last_day": 1405.9322,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.2317,
+   "t1": 99.0676,
+   "tn": 105.2048,
+   "artist_name": "Beirut"
+  },
+  {
+   "uid": 469,
+   "artist_id": 27160,
+   "n": 8,
+   "first_day": 1471.9559,
+   "last_day": 1496.0181,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": 0.6599,
+   "t1": 8.9817,
+   "tn": 33.044,
+   "artist_name": "Charlie Brown Jr."
+  },
+  {
+   "uid": 469,
+   "artist_id": 53072,
+   "n": 8,
+   "first_day": 1335.0213,
+   "last_day": 1459.9898,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.1531,
+   "t1": 45.01,
+   "tn": 169.9785,
+   "artist_name": "Feist"
+  },
+  {
+   "uid": 469,
+   "artist_id": 66361,
+   "n": 8,
+   "first_day": 1370.7564,
+   "last_day": 1463.9762,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.068,
+   "t1": 41.0236,
+   "tn": 134.2435,
+   "artist_name": "Hot Hot Heat"
+  },
+  {
+   "uid": 469,
+   "artist_id": 110463,
+   "n": 8,
+   "first_day": 1503.6678,
+   "last_day": 1503.9689,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": 2.0066,
+   "t1": 1.031,
+   "tn": 1.332,
+   "artist_name": "Orishas"
+  },
+  {
+   "uid": 469,
+   "artist_id": 114450,
+   "n": 8,
+   "first_day": 1335.0729,
+   "last_day": 1454.7122,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.1784,
+   "t1": 50.2877,
+   "tn": 169.927,
+   "artist_name": "Peter Bjorn And John"
+  },
+  {
+   "uid": 469,
+   "artist_id": 141408,
+   "n": 8,
+   "first_day": 1326.0324,
+   "last_day": 1454.7279,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.1923,
+   "t1": 50.2719,
+   "tn": 178.9674,
+   "artist_name": "S\u00e9rgio Mendes"
+  },
+  {
+   "uid": 469,
+   "artist_id": 153159,
+   "n": 8,
+   "first_day": 1335.0112,
+   "last_day": 1463.6495,
+   "sec": 1920.0,
+   "affinity": 0.002099999925121665,
+   "bla": -0.134,
+   "t1": 41.3503,
+   "tn": 169.9886,
+   "artist_name": "The Strokes"
+  },
+  {
+   "uid": 469,
+   "artist_id": 147493,
+   "n": 7,
+   "first_day": 1340.6988,
+   "last_day": 1463.9709,
+   "sec": 1680.0,
+   "affinity": 0.0017999999690800905,
+   "bla": -0.248,
+   "t1": 41.0289,
+   "tn": 164.301,
+   "artist_name": "The Fratellis"
+  },
+  {
+   "uid": 469,
+   "artist_id": 153101,
+   "n": 7,
+   "first_day": 1455.8759,
+   "last_day": 1456.5251,
+   "sec": 1680.0,
+   "affinity": 0.0017999999690800905,
+   "bla": 0.0025,
+   "t1": 48.4747,
+   "tn": 49.1239,
+   "artist_name": "The Stone Roses"
+  },
+  {
+   "uid": 469,
+   "artist_id": 166645,
+   "n": 7,
+   "first_day": 1325.9003,
+   "last_day": 1438.8932,
+   "sec": 1680.0,
+   "affinity": 0.0017999999690800905,
+   "bla": -0.3845,
+   "t1": 66.1066,
+   "tn": 179.0996,
+   "artist_name": "Wolfmother"
+  },
+  {
+   "uid": 469,
+   "artist_id": 46686,
+   "n": 6,
+   "first_day": 1442.9295,
+   "last_day": 1456.0936,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.2041,
+   "t1": 48.9063,
+   "tn": 62.0704,
+   "artist_name": "Eagle-Eye Cherry"
+  },
+  {
+   "uid": 469,
+   "artist_id": 73828,
+   "n": 6,
+   "first_day": 1323.7026,
+   "last_day": 1501.8597,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": 0.1994,
+   "t1": 3.1402,
+   "tn": 181.2973,
+   "artist_name": "Jet"
+  },
+  {
+   "uid": 469,
+   "artist_id": 78716,
+   "n": 6,
+   "first_day": 1373.9788,
+   "last_day": 1475.031,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.2566,
+   "t1": 29.9688,
+   "tn": 131.0211,
+   "artist_name": "Kaiser Chiefs"
+  },
+  {
+   "uid": 469,
+   "artist_id": 93519,
+   "n": 6,
+   "first_day": 1325.9913,
+   "last_day": 1462.1056,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.4239,
+   "t1": 42.8943,
+   "tn": 179.0086,
+   "artist_name": "Marcelo Camelo E Mallu Magalh\u00e3es"
+  },
+  {
+   "uid": 469,
+   "artist_id": 119341,
+   "n": 6,
+   "first_day": 1336.971,
+   "last_day": 1455.8872,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.4409,
+   "t1": 49.1127,
+   "tn": 168.0289,
+   "artist_name": "Queens Of The Stone Age"
+  },
+  {
+   "uid": 469,
+   "artist_id": 121515,
+   "n": 6,
+   "first_day": 1345.0822,
+   "last_day": 1443.0191,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.4871,
+   "t1": 61.9807,
+   "tn": 159.9177,
+   "artist_name": "Red Hot Chili Peppers"
+  },
+  {
+   "uid": 469,
+   "artist_id": 133068,
+   "n": 6,
+   "first_day": 1345.9895,
+   "last_day": 1446.8842,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.4693,
+   "t1": 58.1156,
+   "tn": 159.0104,
+   "artist_name": "Skank & Nando Reis Milton Lou"
+  },
+  {
+   "uid": 469,
+   "artist_id": 149390,
+   "n": 6,
+   "first_day": 1337.1172,
+   "last_day": 1463.6448,
+   "sec": 1440.0,
+   "affinity": 0.0015999999595806003,
+   "bla": -0.3986,
+   "t1": 41.355,
+   "tn": 167.8827,
+   "artist_name": "The Libertines"
+  },
+  {
+   "uid": 469,
+   "artist_id": 19717,
+   "n": 5,
+   "first_day": 1326.0594,
+   "last_day": 1455.7754,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.6258,
+   "t1": 49.2245,
+   "tn": 178.9405,
+   "artist_name": "Blur"
+  },
+  {
+   "uid": 469,
+   "artist_id": 33790,
+   "n": 5,
+   "first_day": 1324.8623,
+   "last_day": 1324.9369,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.9873,
+   "t1": 180.063,
+   "tn": 180.1375,
+   "artist_name": "C\u00e9sar Menotti & Fabiano"
+  },
+  {
+   "uid": 469,
+   "artist_id": 70657,
+   "n": 5,
+   "first_day": 1357.8328,
+   "last_day": 1441.7866,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.646,
+   "t1": 63.2133,
+   "tn": 147.1671,
+   "artist_name": "Jack Johnson & Ben Harper"
+  },
+  {
+   "uid": 469,
+   "artist_id": 87625,
+   "n": 5,
+   "first_day": 1335.0424,
+   "last_day": 1459.7095,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.5918,
+   "t1": 45.2903,
+   "tn": 169.9574,
+   "artist_name": "Lily Allen & Mark Ronson"
+  },
+  {
+   "uid": 469,
+   "artist_id": 119901,
+   "n": 5,
+   "first_day": 1440.9173,
+   "last_day": 1461.7401,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.3557,
+   "t1": 43.2597,
+   "tn": 64.0825,
+   "artist_name": "Radiohead"
+  },
+  {
+   "uid": 469,
+   "artist_id": 144659,
+   "n": 5,
+   "first_day": 1336.975,
+   "last_day": 1459.7903,
+   "sec": 1200.0,
+   "affinity": 0.0013000000035390258,
+   "bla": -0.5886,
+   "t1": 45.2095,
+   "tn": 168.0249,
+   "artist_name": "The Beautiful Girls"
+  },
+  {
+   "uid": 469,
+   "artist_id": 45917,
+   "n": 4,
+   "first_day": 1355.8122,
+   "last_day": 1463.6208,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": -0.7398,
+   "t1": 41.379,
+   "tn": 149.1876,
+   "artist_name": "Duffy"
+  },
+  {
+   "uid": 469,
+   "artist_id": 93517,
+   "n": 4,
+   "first_day": 1325.9935,
+   "last_day": 1427.8546,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": -0.9556,
+   "t1": 77.1453,
+   "tn": 179.0064,
+   "artist_name": "Marcelo Camelo"
+  },
+  {
+   "uid": 469,
+   "artist_id": 94595,
+   "n": 4,
+   "first_day": 1473.8772,
+   "last_day": 1496.0468,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": 0.0337,
+   "t1": 8.9531,
+   "tn": 31.1226,
+   "artist_name": "Marky Feat. Stamina"
+  },
+  {
+   "uid": 469,
+   "artist_id": 123640,
+   "n": 4,
+   "first_day": 1373.7164,
+   "last_day": 1459.7542,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": -0.7368,
+   "t1": 45.2456,
+   "tn": 131.2835,
+   "artist_name": "Rita Lee & Fernanda Takai"
+  },
+  {
+   "uid": 469,
+   "artist_id": 146013,
+   "n": 4,
+   "first_day": 1335.0893,
+   "last_day": 1459.7062,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": -0.7937,
+   "t1": 45.2937,
+   "tn": 169.9105,
+   "artist_name": "The Cranberries"
+  },
+  {
+   "uid": 469,
+   "artist_id": 154305,
+   "n": 4,
+   "first_day": 1331.9798,
+   "last_day": 1424.9435,
+   "sec": 960.0,
+   "affinity": 0.0010999999940395355,
+   "bla": -0.9591,
+   "t1": 80.0564,
+   "tn": 173.0201,
+   "artist_name": "The White Stripes"
+  },
+  {
+   "uid": 469,
+   "artist_id": 17857,
+   "n": 3,
+   "first_day": 1438.8671,
+   "last_day": 1495.995,
+   "sec": 720.0,
+   "affinity": 0.0007999999797903001,
+   "bla": -0.3674,
+   "t1": 9.0049,
+   "tn": 66.1328,
+   "artist_name": "Billy Idol"
+  },
+  {
+   "uid": 469,
+   "artist_id": 50209,
+   "n": 3,
+   "first_day": 1337.0051,
+   "last_day": 1420.858,
+   "sec": 720.0,
+   "affinity": 0.0007999999797903001,
+   "bla": -1.2388,
+   "t1": 84.1419,
+   "tn": 167.9948,
+   "artist_name": "Eric Clapton"
+  },
+  {
+   "uid": 469,
+   "artist_id": 56755,
+   "n": 3,
+   "first_day": 1455.8068,
+   "last_day": 1455.8738,
+   "sec": 720.0,
+   "affinity": 0.0007999999797903001,
+   "bla": -0.8488,
+   "t1": 49.1261,
+   "tn": 49.1931,
+   "artist_name": "Fuel"
+  },
+  {
+   "uid": 469,
+   "artist_id": 71918,
+   "n": 3,
+   "first_day": 1334.0059,
+   "last_day": 1346.9048,
+   "sec": 720.0,
+   "affinity": 0.0007999999797903001,
+   "bla": -1.4461,
+   "t1": 158.095,
+   "tn": 170.9939,
+   "artist_name": "Janis Joplin, Jimi Hendrix, Syd Barrett And Jim Morrison"
+  },
+  {
+   "uid": 469,
+   "artist_id": 104364,
+   "n": 3,
+   "first_day": 1355.7522,
+   "last_day": 1465.6532,
+   "sec": 720.0,
+   "affinity": 0.0007999999797903001,
+   "bla": -0.9788,
+   "t1": 39.3467,
+   "tn": 149.2476,
+   "artist_name": "Nando Reis & Os Infernais"
+  },
+  {
+   "uid": 469,
+   "artist_id": 10094,
+   "n": 2,
+   "first_day": 1440.6572,
+   "last_day": 1460.0755,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.2552,
+   "t1": 44.9244,
+   "tn": 64.3427,
+   "artist_name": "Ant\u00f4nio Carlos Jobim & Elis Regina"
+  },
+  {
+   "uid": 469,
+   "artist_id": 15300,
+   "n": 2,
+   "first_day": 1326.0474,
+   "last_day": 1497.9064,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -0.6928,
+   "t1": 7.0935,
+   "tn": 178.9524,
+   "artist_name": "Be Your Own Pet"
+  },
+  {
+   "uid": 469,
+   "artist_id": 16114,
+   "n": 2,
+   "first_day": 1438.7365,
+   "last_day": 1441.7905,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.386,
+   "t1": 63.2093,
+   "tn": 66.2633,
+   "artist_name": "Ben Harper And Pearl Jam"
+  },
+  {
+   "uid": 469,
+   "artist_id": 26183,
+   "n": 2,
+   "first_day": 1330.5798,
+   "last_day": 1335.0875,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.8778,
+   "t1": 169.9124,
+   "tn": 174.42,
+   "artist_name": "Cazuza"
+  },
+  {
+   "uid": 469,
+   "artist_id": 49673,
+   "n": 2,
+   "first_day": 1464.0499,
+   "last_day": 1494.0128,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -0.6781,
+   "t1": 10.987,
+   "tn": 40.9499,
+   "artist_name": "Engenheiros Do Hawaii"
+  },
+  {
+   "uid": 469,
+   "artist_id": 53025,
+   "n": 2,
+   "first_day": 1420.8603,
+   "last_day": 1464.6375,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.251,
+   "t1": 40.3624,
+   "tn": 84.1395,
+   "artist_name": "Feeder"
+  },
+  {
+   "uid": 469,
+   "artist_id": 53275,
+   "n": 2,
+   "first_day": 1355.7954,
+   "last_day": 1444.6939,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.4746,
+   "t1": 60.306,
+   "tn": 149.2044,
+   "artist_name": "Fernanda Takai"
+  },
+  {
+   "uid": 469,
+   "artist_id": 54791,
+   "n": 2,
+   "first_day": 1355.7902,
+   "last_day": 1497.9383,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -0.6718,
+   "t1": 7.0616,
+   "tn": 149.2097,
+   "artist_name": "Foo Fighters"
+  },
+  {
+   "uid": 469,
+   "artist_id": 88674,
+   "n": 2,
+   "first_day": 1461.9183,
+   "last_day": 1461.9306,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.1883,
+   "t1": 43.0693,
+   "tn": 43.0816,
+   "artist_name": "Locker Rocket"
+  },
+  {
+   "uid": 469,
+   "artist_id": 103182,
+   "n": 2,
+   "first_day": 1326.0124,
+   "last_day": 1372.9369,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.7872,
+   "t1": 132.063,
+   "tn": 178.9874,
+   "artist_name": "Muse"
+  },
+  {
+   "uid": 469,
+   "artist_id": 116208,
+   "n": 2,
+   "first_day": 1407.4993,
+   "last_day": 1464.6315,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.2707,
+   "t1": 40.3683,
+   "tn": 97.5005,
+   "artist_name": "Placebo"
+  },
+  {
+   "uid": 469,
+   "artist_id": 127848,
+   "n": 2,
+   "first_day": 1503.9511,
+   "last_day": 1504.1597,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": 0.7522,
+   "t1": 0.8401,
+   "tn": 1.0488,
+   "artist_name": "Santa Esmeralda"
+  },
+  {
+   "uid": 469,
+   "artist_id": 135136,
+   "n": 2,
+   "first_day": 1337.9637,
+   "last_day": 1362.7609,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.8059,
+   "t1": 142.2389,
+   "tn": 167.0362,
+   "artist_name": "Sonic Youth"
+  },
+  {
+   "uid": 469,
+   "artist_id": 138051,
+   "n": 2,
+   "first_day": 1459.0967,
+   "last_day": 1463.7902,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -1.1798,
+   "t1": 41.2097,
+   "tn": 45.9032,
+   "artist_name": "Stereophonics"
+  },
+  {
+   "uid": 469,
+   "artist_id": 162222,
+   "n": 2,
+   "first_day": 1455.9692,
+   "last_day": 1497.8872,
+   "sec": 480.0,
+   "affinity": 0.0005000000237487257,
+   "bla": -0.5416,
+   "t1": 7.1126,
+   "tn": 49.0307,
+   "artist_name": "Vanguart"
+  }
+ ],
+ "profile_total_sec": 912000.0,
+ "candidate_artists_in_profile": [
+  104363,
+  110463
+ ],
+ "candidates": [
+  {
+   "item_id": 885510,
+   "artist_id": 135820,
+   "known": false,
+   "count_7d": 6,
+   "cls": "high",
+   "pop": 41,
+   "bla": -5.0,
+   "affinity": 0.0,
+   "release_day": 1526.6690162037037,
+   "levels": {
+    "pop": 4,
+    "bla": 1,
+    "affinity": 1,
+    "release": 5
+   },
+   "x": [
+    0.75,
+    0.0,
+    0.0,
+    1.0,
+    0.0301,
+    0.0691,
+    -0.0658,
+    0.1591
+   ],
+   "z1": [
+    0.8971,
+    0.279,
+    0.1034,
+    0.848
+   ],
+   "h": [
+    0.8971,
+    0.279,
+    0.1034,
+    0.848
+   ],
+   "z2": [
+    0.2204,
+    0.3877,
+    0.1484,
+    0.295
+   ],
+   "P": [
+    0.2387,
+    0.2821,
+    0.2221,
+    0.2571
+   ],
+   "S": 1.497709806697554,
+   "pred": "low",
+   "track_name": "Unbelievable",
+   "artist_name": "Soundtrack",
+   "artist_mbid": "1bf7c8de-dcd1-4274-b27d-c527a182c73e",
+   "artist_rank_in_profile": null
+  },
+  {
+   "item_id": 677074,
+   "artist_id": 110463,
+   "known": true,
+   "count_7d": 1,
+   "cls": "negative",
+   "pop": 8,
+   "bla": 2.006603399257793,
+   "affinity": 0.0021052630618214607,
+   "release_day": 773.4386805555556,
+   "levels": {
+    "pop": 2,
+    "bla": 5,
+    "affinity": 3,
+    "release": 3
+   },
+   "x": [
+    0.25,
+    1.0,
+    0.5,
+    0.5,
+    0.0301,
+    0.0691,
+    -0.0017,
+    -0.168
+   ],
+   "z1": [
+    0.5687,
+    0.2715,
+    -0.0717,
+    0.5752
+   ],
+   "h": [
+    0.5687,
+    0.2715,
+    0.0,
+    0.5752
+   ],
+   "z2": [
+    0.0798,
+    0.3419,
+    0.1065,
+    0.1538
+   ],
+   "P": [
+    0.2271,
+    0.2951,
+    0.2332,
+    0.2445
+   ],
+   "S": 1.495197481301146,
+   "pred": "low",
+   "track_name": "La Calle",
+   "artist_name": "Orishas",
+   "artist_mbid": "cbf11f81-f98d-458d-89e1-194b40ba5b60",
+   "artist_rank_in_profile": 58
+  },
+  {
+   "item_id": 414037,
+   "artist_id": 110463,
+   "known": true,
+   "count_7d": 1,
+   "cls": "negative",
+   "pop": 8,
+   "bla": 2.006603399257793,
+   "affinity": 0.0021052630618214607,
+   "release_day": 880.6098842592593,
+   "levels": {
+    "pop": 2,
+    "bla": 5,
+    "affinity": 3,
+    "release": 3
+   },
+   "x": [
+    0.25,
+    1.0,
+    0.5,
+    0.5,
+    0.0301,
+    0.0691,
+    0.0457,
+    -0.1212
+   ],
+   "z1": [
+    0.5137,
+    0.2183,
+    -0.0348,
+    0.6726
+   ],
+   "h": [
+    0.5137,
+    0.2183,
+    0.0,
+    0.6726
+   ],
+   "z2": [
+    0.264,
+    0.4377,
+    0.0093,
+    0.1217
+   ],
+   "P": [
+    0.2609,
+    0.3104,
+    0.2023,
+    0.2263
+   ],
+   "S": 1.394025742353085,
+   "pred": "low",
+   "track_name": "Testimonio",
+   "artist_name": "Orishas",
+   "artist_mbid": "cbf11f81-f98d-458d-89e1-194b40ba5b60",
+   "artist_rank_in_profile": 58
+  },
+  {
+   "item_id": 885537,
+   "artist_id": 32669,
+   "known": false,
+   "count_7d": 3,
+   "cls": "low",
+   "pop": 32,
+   "bla": -5.0,
+   "affinity": 0.0,
+   "release_day": 510.6782175925926,
+   "levels": {
+    "pop": 4,
+    "bla": 1,
+    "affinity": 1,
+    "release": 2
+   },
+   "x": [
+    0.75,
+    0.0,
+    0.0,
+    0.25,
+    0.0301,
+    0.0691,
+    0.082,
+    -0.0902
+   ],
+   "z1": [
+    0.5551,
+    0.2475,
+    0.3805,
+    0.7355
+   ],
+   "h": [
+    0.5551,
+    0.2475,
+    0.3805,
+    0.7355
+   ],
+   "z2": [
+    0.5839,
+    0.1765,
+    -0.2414,
+    0.3975
+   ],
+   "P": [
+    0.3409,
+    0.2268,
+    0.1494,
+    0.2829
+   ],
+   "S": 1.3743005061729532,
+   "pred": "negative",
+   "track_name": "Sweet Home Alabama",
+   "artist_name": "Creedence Clearwater Revival",
+   "artist_mbid": "109958eb-a335-4c5e-907e-597ff4c6af46",
+   "artist_rank_in_profile": null
+  },
+  {
+   "item_id": 191456,
+   "artist_id": 150221,
+   "known": false,
+   "count_7d": 5,
+   "cls": "mid",
+   "pop": 28,
+   "bla": -5.0,
+   "affinity": 0.0,
+   "release_day": 665.3628935185185,
+   "levels": {
+    "pop": 4,
+    "bla": 1,
+    "affinity": 1,
+    "release": 3
+   },
+   "x": [
+    0.75,
+    0.0,
+    0.0,
+    0.5,
+    0.0301,
+    0.0691,
+    0.0676,
+    0.0702
+   ],
+   "z1": [
+    0.5976,
+    0.1759,
+    0.2988,
+    0.862
+   ],
+   "h": [
+    0.5976,
+    0.1759,
+    0.2988,
+    0.862
+   ],
+   "z2": [
+    0.6771,
+    0.3496,
+    -0.2338,
+    0.324
+   ],
+   "P": [
+    0.3539,
+    0.2551,
+    0.1423,
+    0.2486
+   ],
+   "S": 1.2856507253083325,
+   "pred": "negative",
+   "track_name": "Im A Believer",
+   "artist_name": "The Monkees",
+   "artist_mbid": "b8549efe-f4fd-4dc0-8ef1-226e9c400233",
+   "artist_rank_in_profile": null
+  },
+  {
+   "item_id": 885526,
+   "artist_id": 104363,
+   "known": true,
+   "count_7d": 1,
+   "cls": "negative",
+   "pop": 1,
+   "bla": 1.8998646338642937,
+   "affinity": 0.016842104494571686,
+   "release_day": 1508.8284375,
+   "levels": {
+    "pop": 1,
+    "bla": 4,
+    "affinity": 4,
+    "release": 4
+   },
+   "x": [
+    0.0,
+    0.75,
+    0.75,
+    0.75,
+    0.0301,
+    0.0691,
+    0.0629,
+    0.1423
+   ],
+   "z1": [
+    0.5782,
+    0.2023,
+    0.0556,
+    0.9994
+   ],
+   "h": [
+    0.5782,
+    0.2023,
+    0.0556,
+    0.9994
+   ],
+   "z2": [
+    0.6349,
+    0.5919,
+    -0.1275,
+    0.1657
+   ],
+   "P": [
+    0.3279,
+    0.3141,
+    0.153,
+    0.2051
+   ],
+   "S": 1.2352699608411801,
+   "pred": "negative",
+   "track_name": "Marvin",
+   "artist_name": "Nando Reis",
+   "artist_mbid": "cda86e8a-a26a-4b3a-959c-bc9f8a88a1c1",
+   "artist_rank_in_profile": 14
+  },
+  {
+   "item_id": 630000,
+   "artist_id": 73878,
+   "known": false,
+   "count_7d": 6,
+   "cls": "high",
+   "pop": 19,
+   "bla": -5.0,
+   "affinity": 0.0,
+   "release_day": 224.8088888888889,
+   "levels": {
+    "pop": 3,
+    "bla": 1,
+    "affinity": 1,
+    "release": 2
+   },
+   "x": [
+    0.5,
+    0.0,
+    0.0,
+    0.25,
+    0.0301,
+    0.0691,
+    0.0423,
+    0.095
+   ],
+   "z1": [
+    0.3443,
+    0.0429,
+    0.2109,
+    0.7111
+   ],
+   "h": [
+    0.3443,
+    0.0429,
+    0.2109,
+    0.7111
+   ],
+   "z2": [
+    0.714,
+    0.4339,
+    -0.3301,
+    0.1613
+   ],
+   "P": [
+    0.3727,
+    0.2816,
+    0.1312,
+    0.2144
+   ],
+   "S": 1.187372405355658,
+   "pred": "negative",
+   "track_name": "Bizarre Love Triangle",
+   "artist_name": "Jewel",
+   "artist_mbid": "abae8575-ec8a-4736-abc3-1ad5093a68aa",
+   "artist_rank_in_profile": null
+  },
+  {
+   "item_id": 410988,
+   "artist_id": 110463,
+   "known": true,
+   "count_7d": 1,
+   "cls": "negative",
+   "pop": 8,
+   "bla": 2.006603399257793,
+   "affinity": 0.0021052630618214607,
+   "release_day": 388.7232986111111,
+   "levels": {
+    "pop": 2,
+    "bla": 5,
+    "affinity": 3,
+    "release": 2
+   },
+   "x": [
+    0.25,
+    1.0,
+    0.5,
+    0.25,
+    0.0301,
+    0.0691,
+    -0.0245,
+    0.1908
+   ],
+   "z1": [
+    0.1666,
+    -0.1723,
+    -0.2326,
+    0.5973
+   ],
+   "h": [
+    0.1666,
+    0.0,
+    0.0,
+    0.5973
+   ],
+   "z2": [
+    0.5798,
+    0.5652,
+    -0.2736,
+    -0.0342
+   ],
+   "P": [
+    0.3387,
+    0.3338,
+    0.1443,
+    0.1833
+   ],
+   "S": 1.172181137340754,
+   "pred": "negative",
+   "track_name": "Guajiro",
+   "artist_name": "Orishas",
+   "artist_mbid": "cbf11f81-f98d-458d-89e1-194b40ba5b60",
+   "artist_rank_in_profile": 58
+  }
+ ],
+ "weights": {
+  "W1": [
+   [
+    0.3766,
+    -0.3024,
+    0.517,
+    0.6093,
+    -1.4204,
+    -1.1332,
+    -0.4447,
+    -0.7246
+   ],
+   [
+    0.0968,
+    -0.3188,
+    0.4299,
+    0.3491,
+    -0.4331,
+    0.0562,
+    -0.1322,
+    -1.002
+   ],
+   [
+    0.2098,
+    -0.4881,
+    0.4224,
+    -0.0135,
+    0.2804,
+    0.0405,
+    1.158,
+    -0.3843
+   ],
+   [
+    0.1345,
+    -0.1921,
+    0.3673,
+    0.3417,
+    0.7518,
+    0.7842,
+    1.6558,
+    0.405
+   ]
+  ],
+  "b1": [
+   0.2124,
+   0.0172,
+   0.0857,
+   0.3731
+  ],
+  "W2": [
+   [
+    -0.7286,
+    -0.6716,
+    0.7874,
+    1.1119
+   ],
+   [
+    -0.1052,
+    -0.619,
+    -0.7243,
+    0.5856
+   ],
+   [
+    0.6852,
+    0.3509,
+    -0.6909,
+    -0.419
+   ],
+   [
+    0.2118,
+    0.3785,
+    0.673,
+    -0.0031
+   ]
+  ],
+  "b2": [
+   0.037,
+   0.233,
+   -0.1375,
+   -0.0676
+  ]
+ },
+ "user_embedding": [
+  0.0301,
+  0.0691
+ ],
+ "user_name": "user_000476",
+ "n_artists_in_profile": 104,
+ "top_artists": [
+  {
+   "rank": 1,
+   "artist_id": 30333,
+   "artist_name": "Clube Do Balan\u00e7o",
+   "plays": 493,
+   "affinity": 0.12970000505447388,
+   "mbid": "aba7bd9b-d1a3-46c5-9eb5-2182b306e60b"
+  },
+  {
+   "rank": 2,
+   "artist_id": 7978,
+   "artist_name": "Amy Winehouse",
+   "plays": 483,
+   "affinity": 0.12710000574588776,
+   "mbid": "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3"
+  },
+  {
+   "rank": 3,
+   "artist_id": 48498,
+   "artist_name": "Eletrosamba",
+   "plays": 370,
+   "affinity": 0.09740000218153,
+   "mbid": "c57a0ca5-b863-4c7f-804e-1e5adaefb437"
+  },
+  {
+   "rank": 4,
+   "artist_id": 4374,
+   "artist_name": "Aerosmith",
+   "plays": 167,
+   "affinity": 0.04390000179409981,
+   "mbid": "3d2b98e5-556f-4451-a3ff-c50ea18d57cb"
+  },
+  {
+   "rank": 5,
+   "artist_id": 52596,
+   "artist_name": "Farufyno",
+   "plays": 156,
+   "affinity": 0.041099999099969864,
+   "mbid": "2beb1f27-57c6-4c06-9d5a-3fe6d7bb09af"
+  },
+  {
+   "rank": 6,
+   "artist_id": 89436,
+   "artist_name": "Los Hermanos",
+   "plays": 114,
+   "affinity": 0.029999999329447746,
+   "mbid": "557ac15e-7800-44c3-bb62-d4ab34ac1e28"
+  },
+  {
+   "rank": 7,
+   "artist_id": 70656,
+   "artist_name": "Jack Johnson",
+   "plays": 112,
+   "affinity": 0.029500000178813934,
+   "mbid": "ff6e677f-91dd-4986-a174-8db0474b1799"
+  },
+  {
+   "rank": 8,
+   "artist_id": 127465,
+   "artist_name": "Sambasonics",
+   "plays": 110,
+   "affinity": 0.02889999933540821,
+   "mbid": "cef68aea-6d37-4c62-b9b8-6f0e5ff768df"
+  },
+  {
+   "rank": 9,
+   "artist_id": 108120,
+   "artist_name": "Novos Baianos",
+   "plays": 97,
+   "affinity": 0.025499999523162842,
+   "mbid": "7b543eba-995a-4c30-a37e-f8cac424f167"
+  },
+  {
+   "rank": 10,
+   "artist_id": 149135,
+   "artist_name": "The Kinks",
+   "plays": 96,
+   "affinity": 0.025299999862909317,
+   "mbid": "17b53d9f-5c63-4a09-a593-dde4608e0db9"
+  }
+ ]
+}

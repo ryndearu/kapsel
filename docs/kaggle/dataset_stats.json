@@ -1,0 +1,38 @@
+{
+ "long-term": {
+  "users": 762,
+  "items": 289575,
+  "interactions": 2531394,
+  "density_pct": 1.1472120763459346
+ },
+ "short-term": {
+  "users": 463,
+  "items": 29784,
+  "interactions": 33838,
+  "density_pct": 0.24538085301282264
+ },
+ "T0_day": 1504.999849537037,
+ "lt_start_day": 1322.999849537037,
+ "t_end_day": 1541.999849537037,
+ "class_dist": {
+  "negative": 26282,
+  "low": 4235,
+  "mid": 1542,
+  "high": 1779
+ },
+ "share_known_artist": 0.33119569714522135,
+ "share_organic_exposure": 0.0,
+ "has_organic": false,
+ "positive_count_dist": {
+  "2": 3847,
+  "3": 1390,
+  "4": 733,
+  "5": 390,
+  "6": 238,
+  "7": 161,
+  "8": 111,
+  "9": 124,
+  "10": 562
+ },
+ "share_pos_users_all_ties": 0.2614213197969543
+}

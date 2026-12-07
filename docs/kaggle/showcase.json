@@ -1,0 +1,3556 @@
+{
+ "model": "mlp-artist-emb (rata-rata 3 seed)",
+ "k": 3,
+ "users": [
+  {
+   "uid": 64,
+   "user_name": "user_000065",
+   "n_artists_in_profile": 329,
+   "n_test_events": 32,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 34372,
+     "artist_name": "Daedelus",
+     "mbid": "c787a7a5-e143-4ba6-86df-fab2354dcd44",
+     "plays": 187,
+     "affinity": 0.04545454680919647
+    },
+    {
+     "rank": 2,
+     "artist_id": 19275,
+     "artist_name": "Bloc Party",
+     "mbid": "8c538f11-c141-4588-8ecb-931083524186",
+     "plays": 175,
+     "affinity": 0.04253767803311348
+    },
+    {
+     "rank": 3,
+     "artist_id": 37582,
+     "artist_name": "Death Cab For Cutie",
+     "mbid": "0039c7ae-e1a7-4a7d-9b49-0cbc716821a6",
+     "plays": 166,
+     "affinity": 0.04035002365708351
+    },
+    {
+     "rank": 4,
+     "artist_id": 72379,
+     "artist_name": "Jay Brannan",
+     "mbid": "1db93446-5b1e-490f-a558-d2c8528695c1",
+     "plays": 152,
+     "affinity": 0.036947011947631836
+    },
+    {
+     "rank": 5,
+     "artist_id": 139664,
+     "artist_name": "Sufjan Stevens",
+     "mbid": "01d3c51b-9b98-418a-8d8e-37f6fab59d8c",
+     "plays": 146,
+     "affinity": 0.03548857569694519
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 208989,
+     "track_name": "True Faith (The Morning Sun Remix/Edit)",
+     "track_mbid": "d93202af-e9bd-430d-888a-8978e75e3970",
+     "artist_id": 105849,
+     "artist_name": "New Order",
+     "artist_mbid": "f1106b17-dcbb-45f6-b938-199ccfab50cc",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 96,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.0825332540806052,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 8446,
+     "track_name": "Where Is My Mind?",
+     "track_mbid": "eafca7e2-e4f1-4479-b847-2e1cca83aba0",
+     "artist_id": 116137,
+     "artist_name": "Pixies",
+     "artist_mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433",
+     "known": true,
+     "artist_rank_in_profile": 196,
+     "pop": 120,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 0.9316825832551935,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 10616,
+     "track_name": "Succexy",
+     "track_mbid": "47c55bd9-0bd8-45b0-8a3c-c9b0ddfb98d2",
+     "artist_id": 97808,
+     "artist_name": "Metric",
+     "artist_mbid": "4449ccf6-c948-4d33-aa97-b6ad98ce4b5b",
+     "known": true,
+     "artist_rank_in_profile": 109,
+     "pop": 73,
+     "levels": {
+      "pop": 5,
+      "bla": 3,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 0.9200272263390321,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 208927,
+     "track_name": "Rio",
+     "track_mbid": "c71ac99d-dc09-4c13-9d5c-4e326f3960d2",
+     "artist_id": 65153,
+     "artist_name": "Hey Marseilles",
+     "artist_mbid": "4f0ca99b-0ab2-4861-b8ac-e6dadabff23e",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 0.8704897766763304,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 87868,
+     "track_name": "No Love Lost",
+     "track_mbid": "0f6b4dbc-6744-483e-b940-344c1d7ce1fe",
+     "artist_id": 85506,
+     "artist_name": "Lcd Soundsystem",
+     "artist_mbid": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b",
+     "known": true,
+     "artist_rank_in_profile": 48,
+     "pop": 85,
+     "levels": {
+      "pop": 5,
+      "bla": 4,
+      "affinity": 3,
+      "release": 3
+     },
+     "S": 0.8000605121151243,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 208929,
+     "track_name": "Quick And Painful (Hot Chip Remix)",
+     "track_mbid": "3621dbe3-a682-4b8a-928d-b0409f5e183d",
+     "artist_id": 56117,
+     "artist_name": "Free Blood",
+     "artist_mbid": "cdec201b-7545-49fb-9763-f65057b7ecbf",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.7862551259532694,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 47235,
+     "track_name": "Warm It Up",
+     "track_mbid": "ad162c8c-581e-49d2-bc08-37306cd30fb5",
+     "artist_id": 59660,
+     "artist_name": "Girl Talk",
+     "artist_mbid": "24e36781-1f4a-40af-bd18-c5de61f10c66",
+     "known": true,
+     "artist_rank_in_profile": 14,
+     "pop": 44,
+     "levels": {
+      "pop": 4,
+      "bla": 5,
+      "affinity": 4,
+      "release": 2
+     },
+     "S": 0.5936831908564858,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 208950,
+     "track_name": "Up Tool",
+     "track_mbid": "1548e5cc-4d08-4363-8f5f-f3e1f14708ff",
+     "artist_id": 114047,
+     "artist_name": "Perc & Fractal",
+     "artist_mbid": "5080082d-3d1d-4b9a-a89c-103fa873a9fc",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.5797012603778826,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 209060,
+     "track_name": "Edm",
+     "track_mbid": "12ae59cb-3076-42d2-83e6-4c1f1cf54d87",
+     "artist_id": 150861,
+     "artist_name": "The Orb",
+     "artist_mbid": "42c14c80-bd17-47e4-9bb2-a35897638c4d",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 16,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 0.4661857522397626,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 208962,
+     "track_name": "Violin Concerto In D Major",
+     "track_mbid": "25dc61a0-03db-4409-9b89-3dfc2ba078e7",
+     "artist_id": 90598,
+     "artist_name": "Ludwig Van Beethoven",
+     "artist_mbid": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+     "known": true,
+     "artist_rank_in_profile": 30,
+     "pop": 41,
+     "levels": {
+      "pop": 4,
+      "bla": 4,
+      "affinity": 4,
+      "release": 3
+     },
+     "S": 0.41731873444548556,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 208870,
+     "track_name": "Know Your Onion! (Of Montreal - Cover)",
+     "track_mbid": null,
+     "artist_id": 108993,
+     "artist_name": "Of Montreal",
+     "artist_mbid": "8475297d-fb78-4630-8d74-9b87b6bb7cc8",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 65,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.41497857037200087,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 158043,
+     "track_name": "Relax",
+     "track_mbid": "6d585386-c95d-4501-b750-789f7d0e89d5",
+     "artist_id": 55656,
+     "artist_name": "Frankie Goes To Hollywood",
+     "artist_mbid": "c09c8263-40ef-4352-8031-e438b1ce68fc",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 21,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.37102446092228386,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 116951,
+     "track_name": "Blue Skied An' Clear",
+     "track_mbid": "c289be52-8750-4b5e-9204-44e6a032a8b5",
+     "artist_id": 133843,
+     "artist_name": "Slowdive",
+     "artist_mbid": "a16371b9-7d36-497a-a9d4-42b0a0440c5e",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 22,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.2580279851180776,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 117693,
+     "track_name": "Filthy",
+     "track_mbid": "84726b5f-885b-4de9-b54e-bc07f55cc245",
+     "artist_id": 127119,
+     "artist_name": "Saint Etienne",
+     "artist_mbid": "3997d4a6-c2bd-4191-8406-eb07f0abb5d2",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 35,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 0.2031767199703648,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 195238,
+     "track_name": "Come Dancing",
+     "track_mbid": "40fc5946-62ae-4623-83e7-d44c9a13f16f",
+     "artist_id": 149135,
+     "artist_name": "The Kinks",
+     "artist_mbid": "17b53d9f-5c63-4a09-a593-dde4608e0db9",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 88,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.13368279236045735,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.5787641110093001,
+    "precision3": 0.3333333333333333,
+    "auc": 0.6538461538461539
+   }
+  },
+  {
+   "uid": 71,
+   "user_name": "user_000072",
+   "n_artists_in_profile": 388,
+   "n_test_events": 32,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 79977,
+     "artist_name": "Keane",
+     "mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+     "plays": 433,
+     "affinity": 0.0824919044971466
+    },
+    {
+     "rank": 2,
+     "artist_id": 132066,
+     "artist_name": "Sigur R\u00f3s",
+     "mbid": "f6f2326f-6b25-4170-b89d-e235b25508e8",
+     "plays": 377,
+     "affinity": 0.07182320207357407
+    },
+    {
+     "rank": 3,
+     "artist_id": 7978,
+     "artist_name": "Amy Winehouse",
+     "mbid": "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
+     "plays": 183,
+     "affinity": 0.03486378490924835
+    },
+    {
+     "rank": 4,
+     "artist_id": 169712,
+     "artist_name": "Zucchero",
+     "mbid": "00ed154e-8679-42f0-8f42-e59bd7e185af",
+     "plays": 132,
+     "affinity": 0.02514764666557312
+    },
+    {
+     "rank": 5,
+     "artist_id": 105259,
+     "artist_name": "Nek",
+     "mbid": "af02dd1f-b0cc-4210-bcb1-f34f0c578b5e",
+     "plays": 117,
+     "affinity": 0.022289959713816643
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 63766,
+     "track_name": "Turn",
+     "track_mbid": "949c8b61-bfd9-42e2-b8b8-cdab155baa84",
+     "artist_id": 158512,
+     "artist_name": "Travis",
+     "artist_mbid": "22a40b75-affc-4e69-8884-266d087e4751",
+     "known": true,
+     "artist_rank_in_profile": 7,
+     "pop": 86,
+     "levels": {
+      "pop": 5,
+      "bla": 5,
+      "affinity": 5,
+      "release": 1
+     },
+     "S": 1.9783301872589203,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228517,
+     "track_name": "Glorious",
+     "track_mbid": "6b9136c0-6011-4394-962d-d78cf8cb6952",
+     "artist_id": 8458,
+     "artist_name": "Andreas Johnson",
+     "artist_mbid": "25a5763e-a6e1-4491-8a89-fdc00f0697dc",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 4,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7946899848260252,
+     "count_7d": 15,
+     "cls": "high"
+    },
+    {
+     "item_id": 228642,
+     "track_name": "God Rest Ye Merry Gentlemen",
+     "track_mbid": "6d42cedf-f541-40b6-a4f5-3fa507c73841",
+     "artist_id": 151662,
+     "artist_name": "The Ramsey Lewis Trio",
+     "artist_mbid": "98789b37-4903-42b4-9f5a-2e602684bff5",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.6418639126464107,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228501,
+     "track_name": "Our Last Days As Children",
+     "track_mbid": "1f4c328f-93d0-4268-8765-da7f780c07f5",
+     "artist_id": 51700,
+     "artist_name": "Explosions In The Sky",
+     "artist_mbid": "4236acde-2ce2-441c-a3d4-38d55f1b5474",
+     "known": true,
+     "artist_rank_in_profile": 69,
+     "pop": 64,
+     "levels": {
+      "pop": 4,
+      "bla": 4,
+      "affinity": 3,
+      "release": 2
+     },
+     "S": 1.6374600211619341,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 72052,
+     "track_name": "Dreams",
+     "track_mbid": "082575c0-1e1c-41f9-92d5-5a089ea7a20e",
+     "artist_id": 146013,
+     "artist_name": "The Cranberries",
+     "artist_mbid": "c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.6298847695889596,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228594,
+     "track_name": "Waking Life",
+     "track_mbid": null,
+     "artist_id": 128740,
+     "artist_name": "Schuyler Fisk & Dave Bassett",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.5965224429214862,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228574,
+     "track_name": "Do You Know",
+     "track_mbid": "56e69464-26e6-4a4f-9b84-2874ca870f68",
+     "artist_id": 146013,
+     "artist_name": "The Cranberries",
+     "artist_mbid": "c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 1.5784430519055634,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 158615,
+     "track_name": "Twenty One",
+     "track_mbid": "b69b2713-2d6a-4a8c-9a16-530c951b625b",
+     "artist_id": 146013,
+     "artist_name": "The Cranberries",
+     "artist_mbid": "c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 1.5784430519055634,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228576,
+     "track_name": "The Concept",
+     "track_mbid": "04c704a8-d077-4970-a4bc-cc230033d20a",
+     "artist_id": 146013,
+     "artist_name": "The Cranberries",
+     "artist_mbid": "c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 1.5784430519055634,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 13859,
+     "track_name": "Bubble Toes",
+     "track_mbid": "c29b752c-7b77-49a5-911e-91e420365d2f",
+     "artist_id": 70656,
+     "artist_name": "Jack Johnson",
+     "artist_mbid": "ff6e677f-91dd-4986-a174-8db0474b1799",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.4360524647163349,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 14432,
+     "track_name": "Posters",
+     "track_mbid": "583208ef-df11-45be-8bc5-33a5aca20a67",
+     "artist_id": 70656,
+     "artist_name": "Jack Johnson",
+     "artist_mbid": "ff6e677f-91dd-4986-a174-8db0474b1799",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 77,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.4360524647163349,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 228598,
+     "track_name": "Built This Way",
+     "track_mbid": null,
+     "artist_id": 127449,
+     "artist_name": "Samantha Ronson",
+     "artist_mbid": "ac62c76b-760e-4214-aa51-4a1dfdeffcdb",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.3479100392456769,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 228608,
+     "track_name": "Must Have Been Love",
+     "track_mbid": "e5bae14d-36d1-4123-b0a7-d4e9c0ea6483",
+     "artist_id": 125624,
+     "artist_name": "Roxette",
+     "artist_mbid": "d3b2711f-2baa-441a-be95-14945ca7e6ea",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 27,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.1413101879890113,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 6033,
+     "track_name": "The Voice Within",
+     "track_mbid": "cc3c7a36-1e62-4c62-9a81-327a4693b4ef",
+     "artist_id": 28823,
+     "artist_name": "Christina Aguilera",
+     "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 67,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.7928520566293944,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 13677,
+     "track_name": "Goodnight Goodnight",
+     "track_mbid": "e60c64e2-d23d-48e9-bc23-97b757493ae9",
+     "artist_id": 94664,
+     "artist_name": "Maroon 5",
+     "artist_mbid": "0ab49580-c84f-44d4-875f-d83760ea2cfe",
+     "known": true,
+     "artist_rank_in_profile": 293,
+     "pop": 64,
+     "levels": {
+      "pop": 4,
+      "bla": 3,
+      "affinity": 2,
+      "release": 3
+     },
+     "S": 0.5854555123406833,
+     "count_7d": 3,
+     "cls": "mid"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.47020199776783905,
+    "precision3": 0.3333333333333333,
+    "auc": 0.36363636363636365
+   }
+  },
+  {
+   "uid": 162,
+   "user_name": "user_000163",
+   "n_artists_in_profile": 316,
+   "n_test_events": 38,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 45917,
+     "artist_name": "Duffy",
+     "mbid": "2c4dae8c-e591-49e0-9c5a-62b310a15788",
+     "plays": 278,
+     "affinity": 0.11554447561502457
+    },
+    {
+     "rank": 2,
+     "artist_id": 154001,
+     "artist_name": "The Verve",
+     "mbid": "d4d17620-fd97-4574-92a8-a2cb7e72ce42",
+     "plays": 120,
+     "affinity": 0.04987531155347824
+    },
+    {
+     "rank": 3,
+     "artist_id": 108718,
+     "artist_name": "Oasis",
+     "mbid": "39ab1aed-75e0-4140-bd47-540276886b60",
+     "plays": 118,
+     "affinity": 0.049044057726860046
+    },
+    {
+     "rank": 4,
+     "artist_id": 24573,
+     "artist_name": "Camera Obscura",
+     "mbid": "94219793-a46b-4c39-9397-e05ad633f32d",
+     "plays": 100,
+     "affinity": 0.0415627583861351
+    },
+    {
+     "rank": 5,
+     "artist_id": 48135,
+     "artist_name": "Elbicho",
+     "mbid": "32372bc5-cce2-45c1-807a-288fd850bbcd",
+     "plays": 72,
+     "affinity": 0.029925186187028885
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 415959,
+     "track_name": "Rebuild The Void With Flowers",
+     "track_mbid": null,
+     "artist_id": 103371,
+     "artist_name": "Mute",
+     "artist_mbid": "e3cea45c-3ac4-45bd-9254-c646db2097de",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.1774044580691791,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 56985,
+     "track_name": "Chasing Pavements",
+     "track_mbid": "17c9a31c-22a0-4c18-9385-c2b9cf759f30",
+     "artist_id": 4057,
+     "artist_name": "Adele",
+     "artist_mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 48,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.1165089121701253,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 57416,
+     "track_name": "Tired",
+     "track_mbid": "4c24975a-998c-416c-9574-341dc487d86f",
+     "artist_id": 4057,
+     "artist_name": "Adele",
+     "artist_mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 48,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.1165089121701253,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 415914,
+     "track_name": "Pression",
+     "track_mbid": null,
+     "artist_id": 72314,
+     "artist_name": "Javi Boss",
+     "artist_mbid": "1fcdd3f8-21b6-4d69-8f8f-9f5bc9817b58",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.0893753013379734,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 416055,
+     "track_name": "Bodh Gaya",
+     "track_mbid": "ad04db22-c464-480d-9b6b-4ab941758bac",
+     "artist_id": 168693,
+     "artist_name": "Yuki Morita",
+     "artist_mbid": "a16fdc08-e10c-4438-8a70-84de6137521c",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.0337362953655391,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 186373,
+     "track_name": "I Know A Place",
+     "track_mbid": "2763527c-656b-4ac9-9614-e5e2cda5ec01",
+     "artist_id": 114816,
+     "artist_name": "Petula Clark",
+     "artist_mbid": "40e69149-45a7-4dab-8128-c5a4d9654eeb",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 15,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.9183776090445672,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 416006,
+     "track_name": "Memory Stealer",
+     "track_mbid": "1284a67a-0853-45f3-a77e-a08267241401",
+     "artist_id": 150940,
+     "artist_name": "The Outside Agency",
+     "artist_mbid": "bc0875f7-016f-425d-a558-c19054a810dc",
+     "known": true,
+     "artist_rank_in_profile": 33,
+     "pop": 2,
+     "levels": {
+      "pop": 2,
+      "bla": 3,
+      "affinity": 3,
+      "release": 5
+     },
+     "S": 0.9066291871313811,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 416014,
+     "track_name": "Day Of Judgement (Ophidian'S Mainstage Rmx)",
+     "track_mbid": null,
+     "artist_id": 161205,
+     "artist_name": "Unnatural Selection & Cik",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.904254564771385,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 416026,
+     "track_name": "Having Fun",
+     "track_mbid": null,
+     "artist_id": 41481,
+     "artist_name": "Dj Dione",
+     "artist_mbid": "6b04e946-0564-4353-9912-de2ab182d9d9",
+     "known": true,
+     "artist_rank_in_profile": 44,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 2,
+      "affinity": 3,
+      "release": 4
+     },
+     "S": 0.7531622908159212,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 415970,
+     "track_name": "En La Arena",
+     "track_mbid": null,
+     "artist_id": 84137,
+     "artist_name": "La Media Luna",
+     "artist_mbid": null,
+     "known": true,
+     "artist_rank_in_profile": 58,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 2,
+      "affinity": 3,
+      "release": 3
+     },
+     "S": 0.6522298138213978,
+     "count_7d": 3,
+     "cls": "high"
+    },
+    {
+     "item_id": 250382,
+     "track_name": "Could It Be I'M In Love",
+     "track_mbid": "b321f98d-614b-4d7a-a90b-bbb6a3f87427",
+     "artist_id": 99953,
+     "artist_name": "Minnie Riperton",
+     "artist_mbid": "e842abf7-8a63-4602-8879-75958c2884a1",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 17,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.31609951993741775,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 415865,
+     "track_name": "Nightmare",
+     "track_mbid": "57ce8f48-da57-4b93-9990-44b57c87bef5",
+     "artist_id": 44807,
+     "artist_name": "Dover",
+     "artist_mbid": "74508b04-b376-4f38-966c-f16d53eab3de",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 4,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.312710261360615,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 415968,
+     "track_name": "Fantasy",
+     "track_mbid": "3f5f72bc-38e9-4eda-94fc-cde17feb826c",
+     "artist_id": 29315,
+     "artist_name": "Cilla Black",
+     "artist_mbid": "e002853b-7843-449b-a46a-c35fe6b8bed5",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.1670444841531231,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 415966,
+     "track_name": "This Time I'M In It For Love",
+     "track_mbid": "4a3e97a7-756c-4b8c-b887-edb2deb6174e",
+     "artist_id": 29315,
+     "artist_name": "Cilla Black",
+     "artist_mbid": "e002853b-7843-449b-a46a-c35fe6b8bed5",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.1670444841531231,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 20266,
+     "track_name": "Anyone Who Had A Heart",
+     "track_mbid": "f0130b63-01f1-4b78-9072-0eb9eba0e756",
+     "artist_id": 29315,
+     "artist_name": "Cilla Black",
+     "artist_mbid": "e002853b-7843-449b-a46a-c35fe6b8bed5",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.1459309319101471,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.0,
+    "precision3": 0.0,
+    "auc": 0.5277777777777778
+   }
+  },
+  {
+   "uid": 430,
+   "user_name": "user_000435",
+   "n_artists_in_profile": 35,
+   "n_test_events": 20,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 166505,
+     "artist_name": "Within Temptation",
+     "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a",
+     "plays": 431,
+     "affinity": 0.5539845824241638
+    },
+    {
+     "rank": 2,
+     "artist_id": 121515,
+     "artist_name": "Red Hot Chili Peppers",
+     "mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+     "plays": 103,
+     "affinity": 0.13239075243473053
+    },
+    {
+     "rank": 3,
+     "artist_id": 105331,
+     "artist_name": "Nelly Furtado",
+     "mbid": "13655113-cd16-4b43-9dca-cadbbf26ee05",
+     "plays": 54,
+     "affinity": 0.06940873712301254
+    },
+    {
+     "rank": 4,
+     "artist_id": 106643,
+     "artist_name": "Nightwish",
+     "mbid": "00a9f935-ba93-4fc8-a33a-993abe9c936b",
+     "plays": 40,
+     "affinity": 0.0514138825237751
+    },
+    {
+     "rank": 5,
+     "artist_id": 92323,
+     "artist_name": "Mahogany",
+     "mbid": "7ae235e2-429b-4162-9783-c038d820331a",
+     "plays": 36,
+     "affinity": 0.04627249389886856
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 54893,
+     "track_name": "Flightless Bird, American Mouth",
+     "track_mbid": "ba845dbb-6342-4f55-82bc-6b89ff3fcb72",
+     "artist_id": 69635,
+     "artist_name": "Iron & Wine",
+     "artist_mbid": "c3f28da8-662d-4f09-bdc7-3084bf685930",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 95,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.2371700525064018,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 205359,
+     "track_name": "Tak Jak Teraz Jest",
+     "track_mbid": "dcae553d-69ac-425d-a128-763b814e48de",
+     "artist_id": 115520,
+     "artist_name": "Pid\u017cama Porno",
+     "artist_mbid": "2645702c-97a3-45dd-b408-707362116101",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 9,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 2.1475060099248116,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 252155,
+     "track_name": "Full Moon",
+     "track_mbid": "5dff464a-7487-45cf-8b5b-05445a728456",
+     "artist_id": 144853,
+     "artist_name": "The Black Ghosts",
+     "artist_mbid": "f6dcd1e0-ad40-4687-8501-5b9a0d1d74e4",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 30,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.034697299321127,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 152373,
+     "track_name": "The Unforgiven",
+     "track_mbid": "9fba4da4-9079-445f-8d23-1ad946601d04",
+     "artist_id": 10285,
+     "artist_name": "Apocalyptica",
+     "artist_mbid": "788ad31c-bf0c-4a31-83f8-b8b130d79c76",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 52,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 2.0005503916172125,
+     "count_7d": 5,
+     "cls": "high"
+    },
+    {
+     "item_id": 108943,
+     "track_name": "Imaginations From The Other Side",
+     "track_mbid": "61020907-1a0a-4e95-a0cf-cf96e51ea6c8",
+     "artist_id": 19175,
+     "artist_name": "Blind Guardian",
+     "artist_mbid": "7fa7fc04-1011-4876-8095-ecd232edea87",
+     "known": true,
+     "artist_rank_in_profile": 7,
+     "pop": 25,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 5,
+      "release": 2
+     },
+     "S": 1.9511096990624228,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 233636,
+     "track_name": "Eyes On Fire",
+     "track_mbid": "d1038661-14f3-47e7-9b81-db210eee4145",
+     "artist_id": 19539,
+     "artist_name": "Blue Foundation",
+     "artist_mbid": "455aca99-38f3-47cb-aa6b-820cf9de3c91",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 13,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.9206663778426598,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 29057,
+     "track_name": "The Unforgiven Ii",
+     "track_mbid": "fb338428-d39c-4392-b6d3-2cb444847154",
+     "artist_id": 97702,
+     "artist_name": "Metallica",
+     "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 117,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7238329072558596,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 119098,
+     "track_name": "Orion",
+     "track_mbid": "b6cbe414-8b21-4600-8588-f6a80fd7043a",
+     "artist_id": 97702,
+     "artist_name": "Metallica",
+     "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 117,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7238329072558596,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 40377,
+     "track_name": "I Disappear",
+     "track_mbid": "84f54cf7-b0dc-4883-a924-e4c80e2f4217",
+     "artist_id": 97702,
+     "artist_name": "Metallica",
+     "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 117,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7238329072558596,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 108143,
+     "track_name": "Better Than You",
+     "track_mbid": "89ae837c-6033-459c-bf43-f4424df3de8b",
+     "artist_id": 97702,
+     "artist_name": "Metallica",
+     "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 117,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7238329072558596,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 32911,
+     "track_name": "Enter Sandman",
+     "track_mbid": "62c2e20a-559e-422f-a44c-9afa7882f0c4",
+     "artist_id": 97702,
+     "artist_name": "Metallica",
+     "artist_mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 117,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.7238329072558596,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 101297,
+     "track_name": "My Lover'S Gone",
+     "track_mbid": "24f47ad1-d7cb-43f3-baf2-53fc2c942d18",
+     "artist_id": 39718,
+     "artist_name": "Dido",
+     "artist_mbid": "d1353a0c-26fb-4318-a116-defde9c7c9ad",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 70,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.6928958651033226,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 3168,
+     "track_name": "Never Think",
+     "track_mbid": "43039b94-e279-4975-9e0f-945c5bc2fa6c",
+     "artist_id": 124147,
+     "artist_name": "Robert Pattinson",
+     "artist_mbid": "28f87490-205b-4187-970b-cd48881f5225",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 7,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.6106330181561275,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 834772,
+     "track_name": "Khabar Nahi - Songshut.Com",
+     "track_mbid": null,
+     "artist_id": 135067,
+     "artist_name": "Songshut.Com",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.2776620146730124,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 834768,
+     "track_name": "Shut Up & Bounce - Songshut.Com",
+     "track_mbid": null,
+     "artist_id": 135067,
+     "artist_name": "Songshut.Com",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.2776620146730124,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.7039180890341348,
+    "precision3": 0.6666666666666666,
+    "auc": 0.74
+   }
+  },
+  {
+   "uid": 607,
+   "user_name": "user_000614",
+   "n_artists_in_profile": 159,
+   "n_test_events": 24,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 160318,
+     "artist_name": "U2",
+     "mbid": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+     "plays": 585,
+     "affinity": 0.20997846126556396
+    },
+    {
+     "rank": 2,
+     "artist_id": 62166,
+     "artist_name": "Guns N' Roses",
+     "mbid": "eeb1195b-f213-4ce1-b28c-8565211f8e43",
+     "plays": 297,
+     "affinity": 0.1066044494509697
+    },
+    {
+     "rank": 3,
+     "artist_id": 35184,
+     "artist_name": "Daniel Kehlmann",
+     "mbid": "cc5e38e9-51bd-415c-bac3-d5aa76bc5918",
+     "plays": 255,
+     "affinity": 0.09152907133102417
+    },
+    {
+     "rank": 4,
+     "artist_id": 98213,
+     "artist_name": "Michael Ende",
+     "mbid": "21442134-2f58-41ed-aa6d-70a250c44c54",
+     "plays": 237,
+     "affinity": 0.08506819605827332
+    },
+    {
+     "rank": 5,
+     "artist_id": 36175,
+     "artist_name": "Dave Matthews Band",
+     "mbid": "07e748f1-075e-428d-85dc-ce3be434e906",
+     "plays": 143,
+     "affinity": 0.05132807046175003
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 10834,
+     "track_name": "On Your Own",
+     "track_mbid": "f08bd102-b9c4-45c7-95b5-c0427cab34a1",
+     "artist_id": 19717,
+     "artist_name": "Blur",
+     "artist_mbid": "ba853904-ae25-4ebb-89d6-c44cfbd71bd2",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 127,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.2483345518414708,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1028560,
+     "track_name": "Cold Duck Time",
+     "track_mbid": "782c6577-10af-4385-8f22-decff71422bb",
+     "artist_id": 86641,
+     "artist_name": "Les Mccann & Eddie Harris",
+     "artist_mbid": "28246ac9-2325-4e23-93c5-1f4eb696943d",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.1129795699002196,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 71642,
+     "track_name": "Go And Say Goodbye",
+     "track_mbid": "015bd504-b91b-416d-b063-63574bb7ed60",
+     "artist_id": 23148,
+     "artist_name": "Buffalo Springfield",
+     "artist_mbid": "22dc19af-d085-4c9b-adfb-22ec256251f1",
+     "known": true,
+     "artist_rank_in_profile": 109,
+     "pop": 25,
+     "levels": {
+      "pop": 3,
+      "bla": 2,
+      "affinity": 2,
+      "release": 2
+     },
+     "S": 1.063413615994145,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 354525,
+     "track_name": "Sex Born Poison (Feat. Buffalo Daughter)",
+     "track_mbid": null,
+     "artist_id": 4950,
+     "artist_name": "Air",
+     "artist_mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538",
+     "known": true,
+     "artist_rank_in_profile": 110,
+     "pop": 153,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 3
+     },
+     "S": 1.0411592346132517,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 19946,
+     "track_name": "Mayfair Song",
+     "track_mbid": "8c5dd5e8-f015-458b-bf15-e68edbd237a6",
+     "artist_id": 4950,
+     "artist_name": "Air",
+     "artist_mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538",
+     "known": true,
+     "artist_rank_in_profile": 110,
+     "pop": 153,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 3
+     },
+     "S": 1.0411592346132517,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 19257,
+     "track_name": "Don'T Be Light",
+     "track_mbid": "464dd116-69ef-43db-954a-f7398317f45b",
+     "artist_id": 4950,
+     "artist_name": "Air",
+     "artist_mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538",
+     "known": true,
+     "artist_rank_in_profile": 110,
+     "pop": 153,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 0.9917614592720017,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 17595,
+     "track_name": "Alpha Beta Gaga",
+     "track_mbid": "90428bbb-be79-4f71-a2f3-e43b7f529084",
+     "artist_id": 4950,
+     "artist_name": "Air",
+     "artist_mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538",
+     "known": true,
+     "artist_rank_in_profile": 110,
+     "pop": 153,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 0.9917614592720017,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 5381,
+     "track_name": "Afternoon Sister",
+     "track_mbid": "a0190b66-5902-4277-96bc-ff94175d1ceb",
+     "artist_id": 4950,
+     "artist_name": "Air",
+     "artist_mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538",
+     "known": true,
+     "artist_rank_in_profile": 110,
+     "pop": 153,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 0.9917614592720017,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 216276,
+     "track_name": "Mein Schwert",
+     "track_mbid": "412ba6af-74e7-45eb-b3da-f64e45e60a49",
+     "artist_id": 39755,
+     "artist_name": "Die Fantastischen Vier",
+     "artist_mbid": "7928481f-848e-4551-b658-472c0aaf0c85",
+     "known": true,
+     "artist_rank_in_profile": 121,
+     "pop": 9,
+     "levels": {
+      "pop": 3,
+      "bla": 2,
+      "affinity": 2,
+      "release": 3
+     },
+     "S": 0.9666020877929321,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1028566,
+     "track_name": "La Bicicleta",
+     "track_mbid": "d9b9a349-0740-4206-abb7-245d45657c65",
+     "artist_id": 33247,
+     "artist_name": "Culcha Candela",
+     "artist_mbid": "a7a1d1ff-1aa7-4a91-a066-cf48976bf92e",
+     "known": true,
+     "artist_rank_in_profile": 117,
+     "pop": 6,
+     "levels": {
+      "pop": 2,
+      "bla": 2,
+      "affinity": 2,
+      "release": 5
+     },
+     "S": 0.8437365731438032,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 101409,
+     "track_name": "A Kind Of Magic",
+     "track_mbid": "577bef56-f00d-48cd-876e-98b7059b90e7",
+     "artist_id": 119281,
+     "artist_name": "Queen",
+     "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 137,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.7875414492594448,
+     "count_7d": 3,
+     "cls": "high"
+    },
+    {
+     "item_id": 57539,
+     "track_name": "Until The Day Is Done",
+     "track_mbid": "d60e8043-0e69-42a7-bb89-106acaec86c3",
+     "artist_id": 119592,
+     "artist_name": "R.E.M.",
+     "artist_mbid": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+     "known": true,
+     "artist_rank_in_profile": 67,
+     "pop": 124,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 3
+     },
+     "S": 0.7592912325769087,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 274276,
+     "track_name": "Dead On Time",
+     "track_mbid": "087b1dc8-6386-4be4-8e40-656458c3089a",
+     "artist_id": 119281,
+     "artist_name": "Queen",
+     "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 137,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 0.7227199287272249,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 5003,
+     "track_name": "Footballer'S Wife",
+     "track_mbid": "36c1833e-76e8-4606-928f-0489d3e641d6",
+     "artist_id": 7951,
+     "artist_name": "Amy Macdonald",
+     "artist_mbid": "6aa40207-fec8-43a7-991d-b872a42def05",
+     "known": true,
+     "artist_rank_in_profile": 16,
+     "pop": 28,
+     "levels": {
+      "pop": 4,
+      "bla": 3,
+      "affinity": 4,
+      "release": 3
+     },
+     "S": 0.6785393492900064,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 71236,
+     "track_name": "Gates Of Eden",
+     "track_mbid": "21a6db8a-680b-4615-803b-cea038cb96fe",
+     "artist_id": 19870,
+     "artist_name": "Bob Dylan",
+     "artist_mbid": "72c536dc-7137-4477-a521-567eeb840fa8",
+     "known": true,
+     "artist_rank_in_profile": 40,
+     "pop": 123,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 3,
+      "release": 2
+     },
+     "S": 0.2848329633436644,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.07759626176752121,
+    "precision3": 0.3333333333333333,
+    "auc": 0.67
+   }
+  },
+  {
+   "uid": 663,
+   "user_name": "user_000671",
+   "n_artists_in_profile": 198,
+   "n_test_events": 29,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 81042,
+     "artist_name": "Kid Loco",
+     "mbid": "8027281d-79e4-4ddc-a8a7-6e6bf9254ad3",
+     "plays": 543,
+     "affinity": 0.05464975908398628
+    },
+    {
+     "rank": 2,
+     "artist_id": 140551,
+     "artist_name": "Sussie 4",
+     "mbid": "60a7cabd-764f-4185-9b28-d095f116a81f",
+     "plays": 437,
+     "affinity": 0.04398148134350777
+    },
+    {
+     "rank": 3,
+     "artist_id": 158059,
+     "artist_name": "Towa Tei",
+     "mbid": "440cb8ef-cee3-4711-8408-b1bd6e93f390",
+     "plays": 416,
+     "affinity": 0.04186795651912689
+    },
+    {
+     "rank": 4,
+     "artist_id": 50844,
+     "artist_name": "Estelle",
+     "mbid": "4c7a5854-6b75-4623-a684-6a3d785d9015",
+     "plays": 311,
+     "affinity": 0.031300321221351624
+    },
+    {
+     "rank": 5,
+     "artist_id": 45184,
+     "artist_name": "Dragonette",
+     "mbid": "00ef5e52-582b-4d53-a03a-bbd5b3084197",
+     "plays": 278,
+     "affinity": 0.027979066595435143
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 1081087,
+     "track_name": "Wonderous Muthafunkers Remix",
+     "track_mbid": null,
+     "artist_id": 35388,
+     "artist_name": "Danny Clarke & Susu Bobien",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 2.1531105690516603,
+     "count_7d": 13,
+     "cls": "high"
+    },
+    {
+     "item_id": 132145,
+     "track_name": "To Have And Not To Hold",
+     "track_mbid": "5beb2acc-7352-417c-bd1f-8beed87407bc",
+     "artist_id": 91936,
+     "artist_name": "Madonna",
+     "artist_mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 114,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 2.1409122360965083,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 543647,
+     "track_name": "Music (Groove Armada 12\" Mix)",
+     "track_mbid": "720d5886-eb76-4373-8981-3652b0248f51",
+     "artist_id": 91936,
+     "artist_name": "Madonna",
+     "artist_mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 114,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.098832709295828,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 13546,
+     "track_name": "Rock The House",
+     "track_mbid": "8670f655-0740-4a00-929e-2e83a0411d8a",
+     "artist_id": 60720,
+     "artist_name": "Gorillaz",
+     "artist_mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 114,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 2.072668368373081,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 13543,
+     "track_name": "November Has Come",
+     "track_mbid": "ef5190a2-f724-479f-a604-0e958008701c",
+     "artist_id": 60720,
+     "artist_name": "Gorillaz",
+     "artist_mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 114,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 2.072668368373081,
+     "count_7d": 5,
+     "cls": "mid"
+    },
+    {
+     "item_id": 317879,
+     "track_name": "A Festa",
+     "track_mbid": "7aca666f-65ee-4247-b4a4-9f630dd6289e",
+     "artist_id": 159344,
+     "artist_name": "Tr\u00fcby Trio",
+     "artist_mbid": "b2cfebaa-0e1a-423f-b0c2-4b2ce65c6523",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 12,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 2.057423859306599,
+     "count_7d": 4,
+     "cls": "low"
+    },
+    {
+     "item_id": 621389,
+     "track_name": "Two Sides",
+     "track_mbid": "c85cfbb0-1d72-4cb8-836a-b322e0686834",
+     "artist_id": 158095,
+     "artist_name": "Toxique",
+     "artist_mbid": "46331695-c5ea-4441-83b2-1c6bc57f0379",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 2.0561672756885305,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1081108,
+     "track_name": "Naked Sculpture",
+     "track_mbid": "3a6ab82b-bc8c-4e6c-8530-b9d5c68e877b",
+     "artist_id": 158095,
+     "artist_name": "Toxique",
+     "artist_mbid": "46331695-c5ea-4441-83b2-1c6bc57f0379",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 2.0561672756885305,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1081100,
+     "track_name": "Be Good",
+     "track_mbid": "8b9783e6-2c4b-4340-960b-e631ae19f0ba",
+     "artist_id": 158095,
+     "artist_name": "Toxique",
+     "artist_mbid": "46331695-c5ea-4441-83b2-1c6bc57f0379",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 2.0561672756885305,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1081082,
+     "track_name": "Bakiri Ban (Dj Jorj Mix)",
+     "track_mbid": "48a63f27-598c-4817-82db-87192ca9f4a7",
+     "artist_id": 63891,
+     "artist_name": "Havana Funk",
+     "artist_mbid": "60eefbc0-f725-40f1-a1dc-a3e8e9c0fd3e",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 2.0453346689047973,
+     "count_7d": 17,
+     "cls": "high"
+    },
+    {
+     "item_id": 1081130,
+     "track_name": "Crookers - Knobbers",
+     "track_mbid": null,
+     "artist_id": 52746,
+     "artist_name": "Fatboy Slim",
+     "artist_mbid": "34c63966-445c-4613-afe1-4f0e1e53ae9a",
+     "known": true,
+     "artist_rank_in_profile": 82,
+     "pop": 78,
+     "levels": {
+      "pop": 5,
+      "bla": 4,
+      "affinity": 3,
+      "release": 4
+     },
+     "S": 1.985476167513453,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 1081145,
+     "track_name": "The Bpa - He'S Frank (Washing Up)",
+     "track_mbid": null,
+     "artist_id": 52746,
+     "artist_name": "Fatboy Slim",
+     "artist_mbid": "34c63966-445c-4613-afe1-4f0e1e53ae9a",
+     "known": true,
+     "artist_rank_in_profile": 82,
+     "pop": 78,
+     "levels": {
+      "pop": 5,
+      "bla": 4,
+      "affinity": 3,
+      "release": 4
+     },
+     "S": 1.985476167513453,
+     "count_7d": 3,
+     "cls": "low"
+    },
+    {
+     "item_id": 295212,
+     "track_name": "Bossa For Jackie (Dedicated To Mrs. Kennedy)",
+     "track_mbid": "aea55c27-09ca-4d9e-ab1d-1a4927532018",
+     "artist_id": 52479,
+     "artist_name": "Fantastic Plastic Machine",
+     "artist_mbid": "30b39f11-2f7b-482c-b3b2-21fd5d30b556",
+     "known": true,
+     "artist_rank_in_profile": 63,
+     "pop": 6,
+     "levels": {
+      "pop": 2,
+      "bla": 5,
+      "affinity": 3,
+      "release": 1
+     },
+     "S": 1.7960947534076765,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 169234,
+     "track_name": "The Staunton Lick",
+     "track_mbid": "d659d3e5-3568-4ab5-a905-6a4db210d961",
+     "artist_id": 86149,
+     "artist_name": "Lemon Jelly",
+     "artist_mbid": "4cbbf0d6-6c78-4e3d-ab25-91b13603cf7c",
+     "known": true,
+     "artist_rank_in_profile": 57,
+     "pop": 15,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 4,
+      "release": 1
+     },
+     "S": 1.261751331415873,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 839689,
+     "track_name": "Tune For Jack",
+     "track_mbid": "b5c0aa87-8610-4d02-a879-9edb67f29a59",
+     "artist_id": 86149,
+     "artist_name": "Lemon Jelly",
+     "artist_mbid": "4cbbf0d6-6c78-4e3d-ab25-91b13603cf7c",
+     "known": true,
+     "artist_rank_in_profile": 57,
+     "pop": 15,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 4,
+      "release": 3
+     },
+     "S": 1.2284862448339096,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.541942129480027,
+    "precision3": 0.3333333333333333,
+    "auc": 0.4732142857142857
+   }
+  },
+  {
+   "uid": 692,
+   "user_name": "user_000700",
+   "n_artists_in_profile": 61,
+   "n_test_events": 27,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 129171,
+     "artist_name": "Seabound",
+     "mbid": "816ba2e2-31da-4cb7-ace0-99546f6bd657",
+     "plays": 227,
+     "affinity": 0.16740413010120392
+    },
+    {
+     "rank": 2,
+     "artist_id": 1853,
+     "artist_name": "4Tune8",
+     "mbid": null,
+     "plays": 221,
+     "affinity": 0.1629793494939804
+    },
+    {
+     "rank": 3,
+     "artist_id": 128496,
+     "artist_name": "Scandy",
+     "mbid": "62d9e6ff-702a-4734-b6d0-4b6705c15d93",
+     "plays": 65,
+     "affinity": 0.04793510213494301
+    },
+    {
+     "rank": 4,
+     "artist_id": 117721,
+     "artist_name": "Pride And Fall",
+     "mbid": "2872431f-2440-4cca-9a11-e96852b47394",
+     "plays": 62,
+     "affinity": 0.04572271555662155
+    },
+    {
+     "rank": 5,
+     "artist_id": 170860,
+     "artist_name": "\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0417\u0430\u0433\u043e\u0440\u0438\u043d\u0441\u043a\u0438\u0439",
+     "mbid": "3e2255df-59c6-458f-964c-26bbadaa1d0b",
+     "plays": 56,
+     "affinity": 0.04129793494939804
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 353747,
+     "track_name": "The Force",
+     "track_mbid": "ce8a66a5-b753-494f-847b-fa43ca587a4d",
+     "artist_id": 8263,
+     "artist_name": "And One",
+     "artist_mbid": "f04cc80e-0f59-45b8-aaf4-ac81035644e9",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 11,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.440672390441144,
+     "count_7d": 13,
+     "cls": "high"
+    },
+    {
+     "item_id": 34307,
+     "track_name": "Love You To The End",
+     "track_mbid": "c7ead47f-180b-438b-a4b5-74ae99331e5d",
+     "artist_id": 8263,
+     "artist_name": "And One",
+     "artist_mbid": "f04cc80e-0f59-45b8-aaf4-ac81035644e9",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 11,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.440672390441144,
+     "count_7d": 16,
+     "cls": "high"
+    },
+    {
+     "item_id": 1152623,
+     "track_name": "The Outpost",
+     "track_mbid": null,
+     "artist_id": 62617,
+     "artist_name": "H-God",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 2.0245224176368675,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1152637,
+     "track_name": "Der Tag An Dem Es Fr\u00f6sche Regnet",
+     "track_mbid": "8da2a6ce-4f17-4c38-8913-63ab4ca6b6c4",
+     "artist_id": 68578,
+     "artist_name": "In Strict Confidence",
+     "artist_mbid": "28c0c945-dea4-4090-9257-c039c464b89d",
+     "known": true,
+     "artist_rank_in_profile": 38,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 4,
+      "affinity": 3,
+      "release": 5
+     },
+     "S": 1.9634509741601995,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1152643,
+     "track_name": "Herzattacke",
+     "track_mbid": "d55f6bd7-c5e9-488f-8a92-b2fa0246d7d4",
+     "artist_id": 68578,
+     "artist_name": "In Strict Confidence",
+     "artist_mbid": "28c0c945-dea4-4090-9257-c039c464b89d",
+     "known": true,
+     "artist_rank_in_profile": 38,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 4,
+      "affinity": 3,
+      "release": 5
+     },
+     "S": 1.9634509741601995,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1152724,
+     "track_name": "The Sense Of Flesh",
+     "track_mbid": "89747dfa-9dac-49ba-b02b-99a1298d77fd",
+     "artist_id": 136523,
+     "artist_name": "Spineflesh",
+     "artist_mbid": "2223518f-6ae0-46f0-a737-12717203e771",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.9323316567760782,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1152720,
+     "track_name": "Day 13",
+     "track_mbid": "caee5a35-97f8-4ac1-9869-c26bcac9450a",
+     "artist_id": 33222,
+     "artist_name": "Cue To Recall",
+     "artist_mbid": "b972dac9-82d8-4c77-8e5c-3cdb3b033a54",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.6452737728794948,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 1152719,
+     "track_name": "Problem \u2116 55",
+     "track_mbid": null,
+     "artist_id": 33222,
+     "artist_name": "Cue To Recall",
+     "artist_mbid": "b972dac9-82d8-4c77-8e5c-3cdb3b033a54",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 1.6452737728794948,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 719999,
+     "track_name": "Lust",
+     "track_mbid": "68f21e5e-e755-45be-aac2-51eee7a1817f",
+     "artist_id": 162569,
+     "artist_name": "Velvet Acid Christ",
+     "artist_mbid": "68898948-189b-4098-9f05-639333763b44",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 3,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.632237210437685,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 1152681,
+     "track_name": "Shelter (According To Combichrist)",
+     "track_mbid": "b84ba7be-2c30-44ff-b983-2d0dbf6083b2",
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 0.5521972138648065,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1152684,
+     "track_name": "Tb Memory (Exclusive Track)",
+     "track_mbid": null,
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 0.5521972138648065,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 58092,
+     "track_name": "Android",
+     "track_mbid": "d919c96b-8ac5-4ca6-8a42-99af95584f1c",
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.398912650063332,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 189267,
+     "track_name": "Sleep:Less",
+     "track_mbid": "944a17af-6327-47f2-ac46-2f1a30d2e772",
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.398912650063332,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 843851,
+     "track_name": "Repeat It (Apoptygma Berzerk Remix)",
+     "track_mbid": "3eaf5055-51fd-4ebf-ac23-2ced3fdb54bd",
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 0.398912650063332,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1009743,
+     "track_name": "Regret (Combichrist Remix)",
+     "track_mbid": "a1a77492-b184-47ac-a88a-ff498d634b3d",
+     "artist_id": 67830,
+     "artist_name": "Icon Of Coil",
+     "artist_mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.39812671786290094,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.9580414003446834,
+    "precision3": 0.6666666666666666,
+    "auc": 0.76
+   }
+  },
+  {
+   "uid": 785,
+   "user_name": "user_000793",
+   "n_artists_in_profile": 297,
+   "n_test_events": 31,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 38069,
+     "artist_name": "Deerhunter",
+     "mbid": "4f416ed7-dda2-45de-a6f1-b986e861cf4b",
+     "plays": 954,
+     "affinity": 0.1196388229727745
+    },
+    {
+     "rank": 2,
+     "artist_id": 12157,
+     "artist_name": "Atlas Sound",
+     "mbid": "1a02453e-5f86-4220-abd6-1d889d2fa517",
+     "plays": 680,
+     "affinity": 0.08527714759111404
+    },
+    {
+     "rank": 3,
+     "artist_id": 151635,
+     "artist_name": "The Radio Dept.",
+     "mbid": "e664d1cd-23ab-48d5-b8fa-e98485daa5be",
+     "plays": 490,
+     "affinity": 0.06144971027970314
+    },
+    {
+     "rank": 4,
+     "artist_id": 166289,
+     "artist_name": "Windy & Carl",
+     "mbid": "1bf10bf6-f9cf-460a-afd1-81a9b1b0128d",
+     "plays": 276,
+     "affinity": 0.034612491726875305
+    },
+    {
+     "rank": 5,
+     "artist_id": 72419,
+     "artist_name": "Jay Reatard",
+     "mbid": "6338a3a4-1676-4a99-b2fb-a3f0072f6b42",
+     "plays": 223,
+     "affinity": 0.027965888381004333
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 1292308,
+     "track_name": "02",
+     "track_mbid": "42652801-e8c3-410f-b9ea-40dc322d946e",
+     "artist_id": 55139,
+     "artist_name": "Fourcolor",
+     "artist_mbid": "35ecde03-e81c-478b-9c58-bf2b5bef7a0a",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.4126008428656593,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 263852,
+     "track_name": "Sickbay",
+     "track_mbid": "9f374edb-ae5c-4baf-a2c7-041fcfb678b3",
+     "artist_id": 89620,
+     "artist_name": "Loscil",
+     "artist_mbid": "4f2c565b-ac40-4678-ba61-4fcf3b97edbc",
+     "known": true,
+     "artist_rank_in_profile": 65,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 4,
+      "affinity": 3,
+      "release": 1
+     },
+     "S": 1.3370313707110595,
+     "count_7d": 3,
+     "cls": "high"
+    },
+    {
+     "item_id": 1002234,
+     "track_name": "Mur",
+     "track_mbid": "d31a7dfb-fc55-41cd-a20d-3c4ec57b06a9",
+     "artist_id": 7265,
+     "artist_name": "Alva Noto + Ryuichi Sakamoto",
+     "artist_mbid": "6edc70bb-c340-4ae6-bdd4-d5fb0c7411de",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 5,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 1.334526528638606,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 242974,
+     "track_name": "Girl With The Silver Eyes",
+     "track_mbid": "b6a818db-0ef7-4970-93d7-76111278272b",
+     "artist_id": 110311,
+     "artist_name": "Oren Ambarchi",
+     "artist_mbid": "9ece08c4-048a-4e5f-9c43-9cf16d580db2",
+     "known": true,
+     "artist_rank_in_profile": 35,
+     "pop": 2,
+     "levels": {
+      "pop": 2,
+      "bla": 4,
+      "affinity": 4,
+      "release": 2
+     },
+     "S": 1.139953276629859,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1292397,
+     "track_name": "Model 25 - \"We(D)Nesday\" - Yah-Weh",
+     "track_mbid": null,
+     "artist_id": 138669,
+     "artist_name": "Stockhausen - Singcircle (Rose)",
+     "artist_mbid": null,
+     "known": true,
+     "artist_rank_in_profile": 189,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 2,
+      "affinity": 2,
+      "release": 4
+     },
+     "S": 0.9939387112083975,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1292216,
+     "track_name": "Quiet Drops",
+     "track_mbid": "fa41d29c-fafe-455a-9cea-30e288098737",
+     "artist_id": 60219,
+     "artist_name": "Goblin",
+     "artist_mbid": "fcd5caac-6344-40ea-942a-5c4bac5e615f",
+     "known": true,
+     "artist_rank_in_profile": 25,
+     "pop": 6,
+     "levels": {
+      "pop": 2,
+      "bla": 4,
+      "affinity": 4,
+      "release": 5
+     },
+     "S": 0.8056830564379741,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 580400,
+     "track_name": "Rainbow Everywhere",
+     "track_mbid": "eef3865b-29ee-4ded-b5c8-65cc43117661",
+     "artist_id": 164821,
+     "artist_name": "Wavves",
+     "artist_mbid": "763cf642-45ad-42ed-a1c3-e977eaa3b260",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 8,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 0.8034218093388392,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1292283,
+     "track_name": "World",
+     "track_mbid": "1303f8ef-990f-46f3-a08d-cc46b5890782",
+     "artist_id": 146301,
+     "artist_name": "The Dead C",
+     "artist_mbid": "45fdf967-5a18-417a-be32-7dda5c0ebbb0",
+     "known": true,
+     "artist_rank_in_profile": 192,
+     "pop": 3,
+     "levels": {
+      "pop": 2,
+      "bla": 2,
+      "affinity": 2,
+      "release": 5
+     },
+     "S": 0.6924575470003148,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1292321,
+     "track_name": "Day Of The Antler [The Obsedioin Ocelot] Excerpt (1964)",
+     "track_mbid": null,
+     "artist_id": 84146,
+     "artist_name": "La Monte Young",
+     "artist_mbid": "40fa96a1-d9c0-4092-a0f9-ca1de5aa125a",
+     "known": true,
+     "artist_rank_in_profile": 183,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 2,
+      "affinity": 2,
+      "release": 5
+     },
+     "S": 0.6721173468299693,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 473827,
+     "track_name": "Pinnochio'S Example",
+     "track_mbid": "7579508a-e8b1-402e-b46b-15524f45ed60",
+     "artist_id": 63756,
+     "artist_name": "Harvey Milk",
+     "artist_mbid": "d8b01cf8-a7ff-41fd-95cb-47b56c9c895f",
+     "known": true,
+     "artist_rank_in_profile": 112,
+     "pop": 6,
+     "levels": {
+      "pop": 2,
+      "bla": 3,
+      "affinity": 2,
+      "release": 4
+     },
+     "S": 0.6638239008195476,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1292341,
+     "track_name": "Dating Cops",
+     "track_mbid": "e9e59e04-f115-48d3-a90e-3ddea0f333a6",
+     "artist_id": 148712,
+     "artist_name": "The Intelligence",
+     "artist_mbid": "11ab49a5-fd58-4905-997d-57e70064e893",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.5031609542632113,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 97749,
+     "track_name": "Gibraltar",
+     "track_mbid": "4707014d-6089-4b8b-bade-704eb6cd5f38",
+     "artist_id": 151635,
+     "artist_name": "The Radio Dept.",
+     "artist_mbid": "e664d1cd-23ab-48d5-b8fa-e98485daa5be",
+     "known": true,
+     "artist_rank_in_profile": 3,
+     "pop": 24,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 5,
+      "release": 2
+     },
+     "S": 0.45800791913937006,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 117244,
+     "track_name": "Pet Grief",
+     "track_mbid": "ca106d84-5344-46e1-9149-d228a1f2b3d4",
+     "artist_id": 151635,
+     "artist_name": "The Radio Dept.",
+     "artist_mbid": "e664d1cd-23ab-48d5-b8fa-e98485daa5be",
+     "known": true,
+     "artist_rank_in_profile": 3,
+     "pop": 24,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 5,
+      "release": 2
+     },
+     "S": 0.45800791913937006,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 122276,
+     "track_name": "I Wanted You To Feel The Same",
+     "track_mbid": "e36019b6-7668-4729-9b45-b4cc6eb215a0",
+     "artist_id": 151635,
+     "artist_name": "The Radio Dept.",
+     "artist_mbid": "e664d1cd-23ab-48d5-b8fa-e98485daa5be",
+     "known": true,
+     "artist_rank_in_profile": 3,
+     "pop": 24,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 5,
+      "release": 2
+     },
+     "S": 0.45800791913937006,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 122274,
+     "track_name": "What Will Give?",
+     "track_mbid": "ea92fdfa-2380-4a46-a39c-63acd3fd48b5",
+     "artist_id": 151635,
+     "artist_name": "The Radio Dept.",
+     "artist_mbid": "e664d1cd-23ab-48d5-b8fa-e98485daa5be",
+     "known": true,
+     "artist_rank_in_profile": 3,
+     "pop": 24,
+     "levels": {
+      "pop": 3,
+      "bla": 5,
+      "affinity": 5,
+      "release": 2
+     },
+     "S": 0.45800791913937006,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.7276545800191442,
+    "precision3": 1.0,
+    "auc": 1.0
+   }
+  },
+  {
+   "uid": 926,
+   "user_name": "user_000934",
+   "n_artists_in_profile": 186,
+   "n_test_events": 29,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 40347,
+     "artist_name": "Dire Straits",
+     "mbid": "614e3804-7d34-41ba-857f-811bad7c2b7a",
+     "plays": 351,
+     "affinity": 0.0776376873254776
+    },
+    {
+     "rank": 2,
+     "artist_id": 10678,
+     "artist_name": "Arctic Monkeys",
+     "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+     "plays": 322,
+     "affinity": 0.0712231770157814
+    },
+    {
+     "rank": 3,
+     "artist_id": 3549,
+     "artist_name": "Acda En De Munnik",
+     "mbid": "60c5c7a0-95e1-493d-ba2e-3d548b5947f0",
+     "plays": 302,
+     "affinity": 0.06679937988519669
+    },
+    {
+     "rank": 4,
+     "artist_id": 144859,
+     "artist_name": "The Black Keys",
+     "mbid": "d15721d8-56b4-453d-b506-fc915b14cba2",
+     "plays": 169,
+     "affinity": 0.03738110885024071
+    },
+    {
+     "rank": 5,
+     "artist_id": 144634,
+     "artist_name": "The Beatles",
+     "mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+     "plays": 160,
+     "affinity": 0.035390399396419525
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 1431750,
+     "track_name": "Surfing Drums",
+     "track_mbid": "e26920b6-5228-4dab-a041-532f3e8ef323",
+     "artist_id": 153294,
+     "artist_name": "The Surfaris",
+     "artist_mbid": "ea9889a3-539d-4549-bff3-cb721b989aa2",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 4
+     },
+     "S": 2.2105310236985063,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 1431743,
+     "track_name": "Cristo Redentor",
+     "track_mbid": "d8dcc8b9-3eea-4257-a3ad-0680f6ae3f0c",
+     "artist_id": 20248,
+     "artist_name": "Bobby Watson & Jack Walrath",
+     "artist_mbid": "8180f7e3-7d22-409a-b608-0d7eaeaa9c4b",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.7830221706155938,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1431744,
+     "track_name": "Nostrand And Fulton",
+     "track_mbid": "5b6d6cad-c269-45f4-93f0-56f95d77d0e8",
+     "artist_id": 55997,
+     "artist_name": "Freddie Hubbard & Woody Shaw",
+     "artist_mbid": "7dfe6673-7437-4347-bfdd-a2bb7c9755c7",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.7430921625451343,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 11297,
+     "track_name": "Holiday",
+     "track_mbid": "80549cae-482b-4e25-8f86-b41f47ef9782",
+     "artist_id": 61297,
+     "artist_name": "Green Day",
+     "artist_mbid": "084308bd-1654-436f-ba03-df6697104e19",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 74,
+     "levels": {
+      "pop": 5,
+      "bla": 1,
+      "affinity": 1,
+      "release": 1
+     },
+     "S": 1.6780640026917963,
+     "count_7d": 4,
+     "cls": "high"
+    },
+    {
+     "item_id": 18867,
+     "track_name": "Last Trip (In Flight)",
+     "track_mbid": "bec0618e-aa89-4a34-b944-f3f2baea4345",
+     "artist_id": 79439,
+     "artist_name": "Kasabian",
+     "artist_mbid": "69b39eab-6577-46a4-a9f5-817839092033",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 58,
+     "levels": {
+      "pop": 4,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 1.6762138772756792,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 1431742,
+     "track_name": "Un Poco Loco",
+     "track_mbid": "8738af49-42fc-4f3f-ba8a-5866d06b3bea",
+     "artist_id": 70857,
+     "artist_name": "Jacky Terrasson Trio",
+     "artist_mbid": "a1708f59-8a7a-4983-b67f-c1f63ac2a815",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.6753527110231083,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 219471,
+     "track_name": "Love Revolution",
+     "track_mbid": "d590583b-44cd-45a4-b24d-d11a1ca16762",
+     "artist_id": 86271,
+     "artist_name": "Lenny Kravitz",
+     "artist_mbid": "0ef3f425-9bd2-4216-9dd2-219d2fe90f1f",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 50,
+     "levels": {
+      "pop": 4,
+      "bla": 3,
+      "affinity": 3,
+      "release": 3
+     },
+     "S": 1.671898876941846,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 247884,
+     "track_name": "High Voltage",
+     "track_mbid": "eb322642-8bba-422b-8005-9ee7b1b780fa",
+     "artist_id": 46691,
+     "artist_name": "Eagles Of Death Metal",
+     "artist_mbid": "de11b037-d880-40e0-8901-0397c768c457",
+     "known": true,
+     "artist_rank_in_profile": 83,
+     "pop": 31,
+     "levels": {
+      "pop": 4,
+      "bla": 4,
+      "affinity": 3,
+      "release": 4
+     },
+     "S": 1.5646764124772623,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1431734,
+     "track_name": "Bring Your Fine Self Home",
+     "track_mbid": "dff85675-3035-4119-86cc-7195ec7e6e50",
+     "artist_id": 5703,
+     "artist_name": "Albert Collins, Robert Cray And Johnny Copeland",
+     "artist_mbid": "3a3480b2-7474-4121-8a04-5d1ff5abc291",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.5596096118238452,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1431733,
+     "track_name": "Get Happy",
+     "track_mbid": null,
+     "artist_id": 70409,
+     "artist_name": "J.J. Johnson",
+     "artist_mbid": "f4c81776-18d1-4722-8e1c-aab2be63ca47",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.4217921479211373,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 638694,
+     "track_name": "Cheese Cake",
+     "track_mbid": "00db281a-fcbd-4eb5-ba96-d87d6025f114",
+     "artist_id": 39307,
+     "artist_name": "Dexter Gordon",
+     "artist_mbid": "cc1588e1-5ba3-45a6-b80c-b31035c89339",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 7,
+     "levels": {
+      "pop": 2,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 1.3455085882966014,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 8586,
+     "track_name": "You Can Have It All",
+     "track_mbid": "cc81887a-79d0-41f0-9d5c-f6e74b4b0644",
+     "artist_id": 78716,
+     "artist_name": "Kaiser Chiefs",
+     "artist_mbid": "90218af4-4d58-4821-8d41-2ee295ebbe21",
+     "known": true,
+     "artist_rank_in_profile": 37,
+     "pop": 101,
+     "levels": {
+      "pop": 5,
+      "bla": 4,
+      "affinity": 4,
+      "release": 1
+     },
+     "S": 1.234221731668699,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 218145,
+     "track_name": "Forty-Five Hundred Times",
+     "track_mbid": "261323fe-6d71-41ad-9d21-d19cf923c2ef",
+     "artist_id": 137574,
+     "artist_name": "Status Quo",
+     "artist_mbid": "1884ed9c-6fe1-468d-a7f8-8d19c9c4e441",
+     "known": true,
+     "artist_rank_in_profile": 171,
+     "pop": 11,
+     "levels": {
+      "pop": 3,
+      "bla": 2,
+      "affinity": 2,
+      "release": 4
+     },
+     "S": 1.066802279493415,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 364163,
+     "track_name": "Tribal Dawn",
+     "track_mbid": "b783d5e0-6463-4d18-baf1-8a76479284b7",
+     "artist_id": 41671,
+     "artist_name": "Dj Food",
+     "artist_mbid": "0019749d-ee29-4a5f-ab17-6bfa11deb969",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 12,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 0.7111973317478242,
+     "count_7d": 2,
+     "cls": "low"
+    },
+    {
+     "item_id": 285117,
+     "track_name": "Respectable",
+     "track_mbid": "dc6f8dac-ee9e-4caa-96cf-83b7512653fc",
+     "artist_id": 152044,
+     "artist_name": "The Rolling Stones",
+     "artist_mbid": "b071f9fa-14b0-4217-8e97-eb41da73f598",
+     "known": true,
+     "artist_rank_in_profile": 59,
+     "pop": 133,
+     "levels": {
+      "pop": 5,
+      "bla": 3,
+      "affinity": 3,
+      "release": 1
+     },
+     "S": 0.4673514685291589,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.5874203951744313,
+    "precision3": 0.3333333333333333,
+    "auc": 0.5185185185185185
+   }
+  },
+  {
+   "uid": 944,
+   "user_name": "user_000952",
+   "n_artists_in_profile": 115,
+   "n_test_events": 15,
+   "top_artists": [
+    {
+     "rank": 1,
+     "artist_id": 115873,
+     "artist_name": "Pink Floyd",
+     "mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+     "plays": 772,
+     "affinity": 0.22725935280323029
+    },
+    {
+     "rank": 2,
+     "artist_id": 149560,
+     "artist_name": "The Lorn",
+     "mbid": null,
+     "plays": 361,
+     "affinity": 0.10627023875713348
+    },
+    {
+     "rank": 3,
+     "artist_id": 82815,
+     "artist_name": "Kosmikud",
+     "mbid": "be047a69-ec3c-4889-a0f5-69f5ae726695",
+     "plays": 210,
+     "affinity": 0.061819251626729965
+    },
+    {
+     "rank": 4,
+     "artist_id": 117198,
+     "artist_name": "Porcupine Tree",
+     "mbid": "169c4c28-858e-497b-81a4-8bc15e0026ea",
+     "plays": 199,
+     "affinity": 0.05858110263943672
+    },
+    {
+     "rank": 5,
+     "artist_id": 119901,
+     "artist_name": "Radiohead",
+     "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+     "plays": 145,
+     "affinity": 0.04268472269177437
+    }
+   ],
+   "songs": [
+    {
+     "item_id": 834068,
+     "track_name": "Mastermind",
+     "track_mbid": "aef60cd3-a196-4542-bc6c-63b40f90a521",
+     "artist_id": 99264,
+     "artist_name": "Mike Oldfield",
+     "artist_mbid": "a1684a49-feaa-4150-b758-d9412fc59f12",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 26,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 3
+     },
+     "S": 2.2860708962661582,
+     "count_7d": 5,
+     "cls": "high"
+    },
+    {
+     "item_id": 1447334,
+     "track_name": "\"Pildid N\u00e4ituselt\"- Jalutusk\u00e4ik",
+     "track_mbid": null,
+     "artist_id": 103314,
+     "artist_name": "Mussorgski",
+     "artist_mbid": "ad683f3c-658f-4d4b-bf62-060e4cc2e560",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.8440859302639065,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1447259,
+     "track_name": "Everyday Is Like Sunday",
+     "track_mbid": "2c7b58c7-a900-4f61-b30e-2093fcd7a070",
+     "artist_id": 102629,
+     "artist_name": "Mr. Lawrence",
+     "artist_mbid": "984f6e2d-04af-4ceb-90f2-e1413643e692",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 1.7787436044341127,
+     "count_7d": 3,
+     "cls": "mid"
+    },
+    {
+     "item_id": 170783,
+     "track_name": "Sometimes",
+     "track_mbid": "cd31f443-e76d-4038-adea-fa822bbb914b",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 48381,
+     "track_name": "My Secret Garden",
+     "track_mbid": "507dbff5-e4a6-40a2-9c32-49b837ec513a",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 120386,
+     "track_name": "But Not Tonight (Extended Mix)",
+     "track_mbid": "fc3848c0-631b-4fc2-aaf6-67cefa3d8a3c",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 200070,
+     "track_name": "New Dress",
+     "track_mbid": "4e3589dd-f692-4687-b208-de99fb8438ac",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 170782,
+     "track_name": "It Doesn'T Matter Two",
+     "track_mbid": "2fe7c4cd-e7e2-4578-b895-4cb36dfbb014",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 91242,
+     "track_name": "A Question Of Lust",
+     "track_mbid": "dca25be0-6c92-491c-bedd-3050ff245dff",
+     "artist_id": 38737,
+     "artist_name": "Depeche Mode",
+     "artist_mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+     "known": true,
+     "artist_rank_in_profile": 61,
+     "pop": 172,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.520764633028719,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1447347,
+     "track_name": "The Scars Have Passed The Land",
+     "track_mbid": null,
+     "artist_id": 149560,
+     "artist_name": "The Lorn",
+     "artist_mbid": null,
+     "known": true,
+     "artist_rank_in_profile": 2,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 5,
+      "affinity": 5,
+      "release": 4
+     },
+     "S": 1.30879677910308,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1447350,
+     "track_name": "Idumea",
+     "track_mbid": null,
+     "artist_id": 149560,
+     "artist_name": "The Lorn",
+     "artist_mbid": null,
+     "known": true,
+     "artist_rank_in_profile": 2,
+     "pop": 1,
+     "levels": {
+      "pop": 1,
+      "bla": 5,
+      "affinity": 5,
+      "release": 4
+     },
+     "S": 1.30879677910308,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 34972,
+     "track_name": "Pictures",
+     "track_mbid": "e9e28ade-ebfb-43b4-968c-fcce3fd64080",
+     "artist_id": 141330,
+     "artist_name": "System Of A Down",
+     "artist_mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+     "known": true,
+     "artist_rank_in_profile": 65,
+     "pop": 79,
+     "levels": {
+      "pop": 5,
+      "bla": 2,
+      "affinity": 2,
+      "release": 1
+     },
+     "S": 1.1064507003875186,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1447325,
+     "track_name": "Tchiribim Tchiribom",
+     "track_mbid": null,
+     "artist_id": 12842,
+     "artist_name": "Avi Toledo & Co",
+     "artist_mbid": null,
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 0,
+     "levels": {
+      "pop": 1,
+      "bla": 1,
+      "affinity": 1,
+      "release": 5
+     },
+     "S": 0.861265467101521,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 1078573,
+     "track_name": "The Frolic",
+     "track_mbid": "07d848d8-bffe-4556-b26c-2c91bdf1ac6b",
+     "artist_id": 33348,
+     "artist_name": "Current 93",
+     "artist_mbid": "944655bc-16b1-48d2-b4ff-f73654612fcf",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 14,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 0.8310333767569018,
+     "count_7d": 1,
+     "cls": "negative"
+    },
+    {
+     "item_id": 55040,
+     "track_name": "This Carnival Is Dead And Gone",
+     "track_mbid": "de18d996-36e5-4c77-bbcd-7474b2e4ea19",
+     "artist_id": 33348,
+     "artist_name": "Current 93",
+     "artist_mbid": "944655bc-16b1-48d2-b4ff-f73654612fcf",
+     "known": false,
+     "artist_rank_in_profile": null,
+     "pop": 14,
+     "levels": {
+      "pop": 3,
+      "bla": 1,
+      "affinity": 1,
+      "release": 2
+     },
+     "S": 0.8310333767569018,
+     "count_7d": 1,
+     "cls": "negative"
+    }
+   ],
+   "metrics": {
+    "ndcg3": 0.95583058934618,
+    "precision3": 0.6666666666666666,
+    "auc": 0.9615384615384616
+   }
+  }
+ ]
+}
