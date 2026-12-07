@@ -187,7 +187,7 @@ code { font-family: var(--mono); font-size: 12px; }
 .toc { position: sticky; top: -20px; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 -28px 8px; padding: 10px 28px; background: var(--panel); border-bottom: 1px solid var(--line); }
 .toc a { padding: 6px 12px; border-radius: 999px; background: var(--tint); font-size: 13px; font-weight: 500; }
 .toc a:hover { background: var(--tint-2); }
-.doc { max-width: 980px; margin-top: 36px; scroll-margin-top: 60px; }
+.doc { margin-top: 36px; scroll-margin-top: 60px; }
 .doc h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
 .doc h3 { margin: 28px 0 6px; font-size: 16px; font-weight: 600; }
 .doc h4 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
@@ -197,8 +197,9 @@ code { font-family: var(--mono); font-size: 12px; }
 .tl__seg { display: grid; gap: 2px; width: var(--w); min-width: 72px; padding: 10px 12px; border-radius: 8px; font-size: 12px; }
 .tl__seg small { color: inherit; opacity: .75; }
 .tl__seg--lt { background: var(--panel-2); }
-.tl__seg--st { background: var(--c-low); color: var(--accent-ink); }
-.tl__seg--obs { background: var(--accent); color: var(--accent-ink); }
+.tl__seg--st { min-width: 140px; background: var(--c-low); color: var(--accent-ink); }
+.tl__seg--obs { min-width: 120px; background: var(--accent); color: var(--accent-ink); }
+.tbl .nowrap { white-space: nowrap; }
 .cards4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 12px 0; }
 .sigcard { display: grid; gap: 6px; align-content: start; padding: 14px 16px; border-radius: var(--r); background: var(--panel-2); }
 .sigcard p { margin: 0; color: var(--muted); font-size: 13px; }
@@ -216,6 +217,8 @@ code { font-family: var(--mono); font-size: 12px; }
 .picker button:hover, .picker button:focus-visible { background: var(--hover); }
 .picker small { color: var(--muted); font-size: 12px; }
 .steps { display: grid; gap: 22px; margin: 20px 0 0; padding: 0; list-style: none; }
+/* grid items default to min-width: auto, so a wide table inside would stretch the step past the card */
+.steps > li { min-width: 0; }
 .steps p { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
 .kv { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 8px 0 0; align-items: center; }
 .kv dt { color: var(--muted); font-size: 12px; }
@@ -253,4 +256,6 @@ code { font-family: var(--mono); font-size: 12px; }
   .famgrid { grid-template-columns: minmax(0, 1fr); }
   .toc { margin: 0 -14px 8px; padding: 10px 14px; }
   .kv { grid-template-columns: minmax(0, 1fr); }
+  .tl { flex-direction: column; }
+  .tl__seg, .tl__seg--st, .tl__seg--obs { width: auto; min-width: 0; }
 }

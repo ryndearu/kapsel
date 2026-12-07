@@ -367,7 +367,7 @@ def main():
             # profile rows: artist name, catalog artist index or -1, n, t1, tn, affinity
             profile=[[NAMES["artist"][a], art_pos.get(a, -1), int(n), round(float(t1), 4), round(float(tn), 4), round(float(f), 6)]
                      for a, n, t1, tn, f in pr[["artist_id", "n", "t1", "tn", "affinity"]].itertuples(index=False)],
-            events=[[int(item_pos[i]), int(c), int(k), s[0], round(float(d), 3)]
+            events=[[int(item_pos[i]), int(c), int(k), s, round(float(d), 3)]
                     for i, c, k, s, d in evu[["item_id", "count", "cls", "split", "first_day"]].itertuples(index=False)],
             heard=sorted(int(item_pos[i]) for i in heard.get(uid, [])),
             top=[] if tops is None else [[NAMES["track"].get(i, "?"), NAMES["artist"][a_of[i]], int(p)]

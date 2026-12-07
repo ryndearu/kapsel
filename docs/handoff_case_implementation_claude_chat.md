@@ -242,7 +242,7 @@ The last stage: a streaming-style web app, built from the `p1/` design, that run
 
 **Display choice:** songs by the same artist often share an identical S. Home and Explore therefore cap songs per artist (2 and 1). The full list keeps the raw ranking.
 
-**Verified:** a headless test (jsdom) covered every route in both languages and the main interactions, with no runtime errors. Not yet checked in a real browser or on a phone layout.
+**Verified:** a headless test (jsdom) covered every route in both languages and the main interactions, with no runtime errors. How it works and Evaluation were also checked in a real browser (Helium, headless screenshots); How it works also at phone width. The other pages are not yet checked on a phone.
 
 File layout and rebuild commands: `web/README.md`.
 
@@ -256,7 +256,7 @@ File layout and rebuild commands: `web/README.md`.
 - Note on artist-embedding numbers: they shifted slightly (0.649 → 0.636) after the loader change. This is documented as log step 23.
 
 ## Possible next steps
-- Check the web app in a real browser (desktop and phone width).
+- Check the remaining pages in a real browser, especially at phone width.
 - Add a prototype demo slot to the presentation plan (doc and slides do not mention `web/` yet).
 - Fill in the speaker names in the doc's plan table.
 - Rehearse the presentation (±45 min).

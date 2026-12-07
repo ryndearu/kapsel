@@ -232,7 +232,19 @@ Urutan kerja dari awal sampai akhir, termasuk masalah yang muncul dan cara menga
   - **Bug yang diperbaiki:** menu akun tertutup sendiri saat toggle diklik, karena menu digambar ulang.
   - **Tes:** saat mati, 0 dari 40 acakan mendarat di listener tanpa lagu baru. Saat nyala, 24 dari 40.
 
+### 8. Perbaikan halaman Cara kerja dan data split
+- Halaman Cara kerja diperiksa dengan screenshot penuh dari browser Helium (headless), di ukuran desktop dan HP. Perbaikannya:
+  - Konten sekarang selebar halaman lain. Sebelumnya dibatasi 980 px.
+  - Baris "BLA & affinity" di tabel Ablation tidak lagi muncul dua kali.
+  - Kolom "Selisih dengan random" lebih rapi: angka di baris pertama, rentang atau "tidak significant" di baris kedua.
+  - Timeline lebih lega di desktop dan tersusun vertikal di HP.
+  - Di HP, isi bagian "Coba hitung" tidak lagi terpotong; tabel yang lebar bisa digeser di dalam kotaknya.
+- Bug data ditemukan dari screenshot halaman Evaluation.
+  - Masalahnya: "Hanya test data" selalu 0, karena script hanya menyimpan huruf pertama pembagian data, sedangkan "train" dan "test" sama-sama berawalan "t".
+  - Script diperbaiki dan data dibuat ulang. Hasilnya 6.767 test, 21.657 training, dan 5.414 validation, cocok dengan notebook.
+  - `db.js` (model dan bobot) tidak berubah sama sekali.
+
 ## Yang belum dilakukan
-- Tampilan belum dicek di browser sungguhan, termasuk ukuran layar HP.
+- Baru halaman Cara kerja dan Evaluation yang dicek di browser sungguhan (Helium), dan hanya Cara kerja yang dicek juga di ukuran HP. Halaman lain belum.
 - Doc dan slide presentasi di claude.ai belum menyebut prototype ini. Perlu ditambah sesi demo.
 - Satu model (1 seed) dipakai di web, jadi angka per listener bisa sedikit berbeda dari rata-rata 3 seed di tabel hasil.

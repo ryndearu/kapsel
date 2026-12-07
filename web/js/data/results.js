@@ -11,7 +11,6 @@ window.KAPSEL.results = {
     { m: "random", ndcg: 0.252, p3: 0.317, uauc: 0.510 }
   ],
   paper: { famOnly: 0.597, mlp: 0.740, mlpAcc: 0.699, mlpF1: 0.356 },
-  pairAblation: { without: "BLA & affinity", dAuc: 0.011, ci: [-0.003, 0.024], drop: 1 },
   yambda: {
     users: "7.734 / 6.426", events: "275.207", neg: 0.960, known: 0.165, organic: 0.329,
     models: [["fam-only", 0.543, 0.043], ["mlp", 0.540, 0.041], ["mlp+svd", 0.557, 0.057, true], ["mlpa", 0.543, 0.043], ["mlpb", 0.541, 0.042]],

@@ -3,7 +3,7 @@
   const K = window.KAPSEL;
   const { esc, num, int, pct, signed, icon } = K.u;
   const { t } = K;
-  const SIGNAL = { pop: "Artist popularity", bla: "BLA", affinity: "Artist affinity", release: "Release date" };
+  const SIGNAL = { pop: "Artist popularity", bla: "BLA", affinity: "Artist affinity", release: "Release date", "bla & affinity": "BLA & affinity" };
 
   function timeline() {
     const db = K.db, f = K.ui.fmtDate;
@@ -32,16 +32,16 @@
       <p>${t("m.r.models.p", { m: esc(best.m) })}</p>
       <div class="table-wrap"><table class="tbl">
         <thead><tr><th>Model</th><th class="num">AUC</th><th class="num">F1</th><th class="num">Accuracy</th><th class="num">${t("m.r.th.aucBin")}</th><th class="num">NDCG@3</th><th class="num">Precision@3</th><th class="num">${t("m.r.th.uauc")}</th><th>${t("m.r.th.d")}</th></tr></thead>
-        <tbody>${R.models.map((m) => `<tr class="${m.best ? "is-best-row" : ""}"><td>${esc(m.m)}${m.best ? ` <span class="badge badge--high">${t("m.r.used")}</span>` : ""}</td>
+        <tbody>${R.models.map((m) => `<tr class="${m.best ? "is-best-row" : ""}"><td class="nowrap">${esc(m.m)}${m.best ? ` <span class="badge badge--high">${t("m.r.used")}</span>` : ""}</td>
           ${cell(m.auc4)}${cell(m.f1)}${cell(m.acc)}${cell(m.aucBin)}${cell(m.ndcg)}${cell(m.p3)}${cell(m.uauc)}
-          <td class="mono">${m.d == null ? "–" : signed(m.d) + (m.ci ? ` [${num(m.ci[0])}; ${num(m.ci[1])}]` : ` (${t("m.r.notSig")})`)}</td></tr>`).join("")}</tbody>
+          <td class="mono nowrap">${m.d == null ? "–" : `${signed(m.d)}<small>${m.ci ? `[${num(m.ci[0])}; ${num(m.ci[1])}]` : t("m.r.notSig")}</small>`}</td></tr>`).join("")}</tbody>
       </table></div>
       <p class="shelf__sub">${t("m.r.paper", { a: num(R.paper.famOnly), b: num(R.paper.mlp) })}</p>
 
       <h3>${t("m.r.abl")}</h3>
       <div class="table-wrap"><table class="tbl">
         <thead><tr><th>${t("m.r.abl.th1")}</th><th class="num">${t("m.r.abl.th2")}</th><th>${t("m.r.abl.th3")}</th><th>${t("m.r.abl.th4")}</th></tr></thead>
-        <tbody>${[...S.ablation, R.pairAblation].map((a) => `<tr><td>${esc(SIGNAL[a.without] || a.without)}</td><td class="num mono">${signed(a.dAuc)}</td><td class="mono">[${signed(a.ci[0])}; ${signed(a.ci[1])}]</td><td>${t("m.r.abl.runs", { n: a.drop })}</td></tr>`).join("")}</tbody>
+        <tbody>${S.ablation.map((a) => `<tr><td>${esc(SIGNAL[a.without] || a.without)}</td><td class="num mono">${signed(a.dAuc)}</td><td class="mono nowrap">[${signed(a.ci[0])}; ${signed(a.ci[1])}]</td><td>${t("m.r.abl.runs", { n: a.drop })}</td></tr>`).join("")}</tbody>
       </table></div>
       <p class="shelf__sub">${t("m.r.abl.sub")}</p>
 
