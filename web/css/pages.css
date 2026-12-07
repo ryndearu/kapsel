@@ -224,7 +224,7 @@ code { font-family: var(--mono); font-size: 12px; }
 .kv dt { color: var(--muted); font-size: 12px; }
 .kv dd { margin: 0; min-width: 0; }
 .vec { display: inline-block; max-width: 100%; overflow-wrap: anywhere; color: var(--ink); }
-.heat { display: grid; grid-template-columns: repeat(64, minmax(0, 1fr)); gap: 1px; height: 18px; max-width: 640px; }
+.heat { display: grid; grid-template-columns: repeat(64, minmax(0, 1fr)); gap: 2px; height: 24px; }
 .heat i { background: rgb(255 255 255 / .05); border-radius: 1px; }
 .heat i.pos { background: rgb(111 191 115 / var(--a)); }
 .heat i.neg { background: rgb(224 112 95 / var(--a)); }
