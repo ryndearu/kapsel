@@ -43,7 +43,6 @@ Only `web/` is needed at runtime. `tools/` and this README are for rebuilding an
 web/
 ├── index.html            App shell (sidebar, top bar, why panel, player), SVG icon sprite, script load order
 ├── favicon.svg           Tab icon
-├── RINGKASAN.md          Plain-language summary (Indonesian) of what was built
 ├── css/
 │   ├── base.css          Design tokens and layout copied from p1 (without the p1–p5 switcher)
 │   └── pages.css         Styles for the added pages: tables, method page, trace, language switch
