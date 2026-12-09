@@ -1,7 +1,7 @@
 """Rebuilds the notebook pipeline (docs/kapsel-demo-lastfm-1k.ipynb) on the full Last.fm-1K and exports
-the browser data in web/data/. Functions marked "notebook" are copied from the notebook's cells.
+the browser data in data/. Functions marked "notebook" are copied from the notebook's cells.
 
-Run: .venv/bin/python web/tools/build-lastfm.py [--archive .cache/lastfm/lastfm-dataset-1K.tar.gz]
+Run: .venv/bin/python tools/build-lastfm.py [--archive .cache/lastfm/lastfm-dataset-1K.tar.gz]
 Needs numpy, pandas (in the project .venv). Reads the archive as a stream, so the 2.4 GB TSV is never extracted.
 """
 
@@ -16,7 +16,7 @@ from types import SimpleNamespace
 import numpy as np
 import pandas as pd
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 TSV_NAME = "userid-timestamp-artid-artname-traid-traname.tsv"
 PROFILE_NAME = "userid-profile.tsv"
 CLASSES = ["negative", "low", "mid", "high"]
@@ -287,7 +287,7 @@ def js(path, call, obj):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--archive", default=str(ROOT / ".cache/lastfm/lastfm-dataset-1K.tar.gz"))
-    ap.add_argument("--out", default=str(ROOT / "web/data"))
+    ap.add_argument("--out", default=str(ROOT / "data"))
     ap.add_argument("--check", default=str(ROOT / "docs/kaggle/discovery_events.csv.gz"))
     args = ap.parse_args()
     out = pathlib.Path(args.out)
