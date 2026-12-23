@@ -5,6 +5,7 @@
   const fmt = (x) => Math.floor(x / 60) + ":" + String(Math.floor(x % 60)).padStart(2, "0");
   const P = { queue: [], i: -1, now: null, len: 220, t: 0, on: false, timer: null, shuffle: false, repeat: false };
   const subs = [];
+  const playSubs = [];
   const set = (id, fn) => document.querySelectorAll(`[data-p="${id}"]`).forEach(fn);
 
   function render() {
@@ -37,12 +38,12 @@
 
   const api = {
     // queue items are {t, a}; sub overrides the artist line for albums and mixes
-    play(queue, i = 0) { P.queue = queue; P.i = i; load(queue[i]); setOn(true); },
+    play(queue, i = 0) { P.queue = queue; P.i = i; load(queue[i]); setOn(true); playSubs.forEach((f) => f(queue[i])); },
     toggle() { if (P.now) setOn(!P.on); },
     step(d) {
       if (!P.queue.length) { P.t = 0; render(); return; }
       P.i = P.shuffle && d > 0 ? Math.floor(Math.random() * P.queue.length) : (P.i + d + P.queue.length) % P.queue.length;
-      load(P.queue[P.i]); setOn(true);
+      load(P.queue[P.i]); setOn(true); playSubs.forEach((f) => f(P.queue[P.i]));
     },
     prev() { if (P.t > 3) { P.t = 0; render(); } else api.step(-1); },
     nudge(sec) { P.t = Math.max(0, Math.min(P.len, P.t + sec)); render(); },
@@ -50,6 +51,7 @@
     toggleShuffle() { P.shuffle = !P.shuffle; render(); },
     toggleRepeat() { P.repeat = !P.repeat; render(); },
     onChange(f) { subs.push(f); },
+    onPlay(f) { playSubs.push(f); },
     refresh: render,
     get now() { return P.now; },
     get on() { return P.on; },

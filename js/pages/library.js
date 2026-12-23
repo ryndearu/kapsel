@@ -9,6 +9,7 @@
     const follows = K.store.follows();
     const tiles = [
       { href: "#/playlist/disukai", c: `<span class="cover cover--liked">${icon("heart")}</span>`, n: t("liked"), s: t("n.songs", { n: K.store.liked().length }) },
+      { href: "#/playlist/harian", c: `<span class="cover cover--daily">${icon("spark")}</span>`, n: t("daily"), s: t("lib.daily.sub") },
       { href: "#/playlist/temukan", c: `<span class="cover cover--disc">${icon("spark")}</span>`, n: t("weekly"), s: t("lib.weekly.sub") },
       ...pls.map((p) => ({ href: `#/playlist/${p.id}`, c: cover(p.name, "Playlist", p.id), n: p.name, s: t("n.songs", { n: p.songs.length }) }))
     ];
