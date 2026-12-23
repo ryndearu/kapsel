@@ -25,8 +25,10 @@
         return;
       }
       if (my !== seq) return;
-      if (!K.player.now) { const first = app.listener.recommend()[0]; if (first) K.player.cue(first); }
     }
+    const day = K.store.simDay();
+    app.listener.sync(day, K.store.playsBeforeDay(day));
+    if (!K.player.now) { const first = app.listener.recommend()[0]; if (first) K.player.cue(first); }
     document.title = (route.page.title ? t(route.page.title) + " · " : "") + "Putarra";
     route.page.render(main, params, app.listener);
     main.scrollTop = 0;
@@ -76,6 +78,48 @@
     const on = K.store.isFollowing(el.dataset.artist);
     el.textContent = t(on ? "following" : "follow");
     el.setAttribute("aria-pressed", on);
+  });
+
+  function onSimChange(msg) {
+    if (app.listener) {
+      const day = K.store.simDay();
+      app.listener.sync(day, K.store.playsBeforeDay(day));
+      if (K.why.openJ != null) K.why.open(app.listener.song(K.why.openJ), false);
+    }
+    K.shell.account();
+    K.router.render();
+    if (msg) K.ui.toast(msg);
+  }
+  K.ui.on("sim-step", (el) => {
+    const d = +el.dataset.d;
+    const prevDay = K.store.simDay();
+    const prevPlays = K.store.playsBeforeDay(prevDay).length;
+    if (!K.store.advanceDays(d)) return;
+    const nextDay = K.store.simDay();
+    const nextPlays = K.store.playsBeforeDay(nextDay).length;
+    const hasNew = nextPlays > prevPlays;
+    onSimChange(t(hasNew ? "sim.toast.updated" : "sim.toast.same", { d: nextDay, date: K.ui.fmtDate(K.db.t0 + nextDay) }));
+  });
+  K.ui.on("sim-set", () => {
+    const cur = K.store.simDay();
+    const val = prompt(t("sim.set.prompt"), String(cur));
+    if (val == null || val.trim() === "" || isNaN(Number(val))) return;
+    if (!K.store.setSimDay(Number(val))) return;
+    const nextDay = K.store.simDay();
+    onSimChange(t("sim.toast.jumped", { d: nextDay, date: K.ui.fmtDate(K.db.t0 + nextDay) }));
+  });
+  K.ui.on("sim-reset", () => {
+    K.store.resetSim();
+    onSimChange(t("sim.toast.reset"));
+  });
+
+  K.player.onPlay((item) => {
+    K.store.logPlay(item);
+    const day = K.store.simDay();
+    const n = K.store.playsOnDay(day).length;
+    K.ui.toast(t("sim.toast.played", { t: item.t, d: day, n }));
+    const note = $("#sim-today-note");
+    if (note) note.textContent = t("sim.todayNote", { n, next: day + 1 });
   });
 
   K.ui.on("lang", (el) => K.i18n.set(el.dataset.lang));

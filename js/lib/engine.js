@@ -11,14 +11,6 @@
     const db = K.db, M = db.model, d = M.d;
     const nf = 5 * FEATS.length;
     this.u = u;
-    this.prof = new Map();
-    this.profByName = new Map();
-    u.profile.forEach((p, rank) => {
-      const row = { name: p[0], a: p[1], n: p[2], t1: p[3], tn: p[4], f: p[5], rank: rank + 1, bla: bla(p[2], p[3], p[4]) };
-      if (row.a >= 0) this.prof.set(row.a, row);
-      this.profByName.set(row.name, row);
-    });
-    this.heard = new Set(u.heard);
     this.events = new Map(u.events.map(([j, n, c, split, day]) => [j, { j, n, c: CLASSES[c], split, day }]));
     this.base = M.W1.map((row, i) => M.b1[i] + dot(row, nf, u.emb));
     this.artCache = new Map();
@@ -29,7 +21,75 @@
       }
       return this.artCache.get(a);
     };
+    this._stateKey = null;
+    this.sync(0, []);
   }
+
+  // rebuild familiarity profile & heard set for simulated day `asOfDay` with realtime `plays` (days < asOfDay)
+  Listener.prototype.sync = function (asOfDay = 0, plays = []) {
+    const day = Math.max(0, Math.floor(Number(asOfDay) || 0));
+    const last = plays.length ? plays[plays.length - 1] : null;
+    const key = `${day}|${plays.length}|${last ? last.day + ":" + last.j + ":" + last.a : ""}`;
+    if (this._stateKey === key) return this;
+    this._stateKey = key;
+
+    const db = K.db;
+    const minAge = db.cfg.minAge || 1 / 24;
+    const byName = new Map();
+    const baseRows = [];
+
+    this.u.profile.forEach((p, rank) => {
+      const t1 = p[3] + day;
+      const tn = p[4] + day;
+      const row = { name: p[0], a: p[1], n: p[2], t1, tn, f: p[5], rank: rank + 1, bla: bla(p[2], t1, tn), added: 0 };
+      byName.set(row.name, row);
+      baseRows.push(row);
+    });
+
+    if (plays.length) {
+      plays.forEach((pl) => {
+        const age = Math.max(day - pl.day, minAge);
+        let row = byName.get(pl.a);
+        if (row) {
+          row.n += 1;
+          row.t1 = Math.min(row.t1, age);
+          row.tn = Math.max(row.tn, age);
+          row.added += 1;
+        } else {
+          const aIdx = db.artistByName.has(pl.a) ? db.artistByName.get(pl.a) : -1;
+          row = { name: pl.a, a: aIdx, n: 1, t1: age, tn: age, f: 0, rank: 0, bla: 0, added: 1, isNew: true };
+          byName.set(pl.a, row);
+        }
+      });
+      let totalN = 0;
+      byName.forEach((r) => { totalN += r.n; });
+      const rows = [...byName.values()];
+      rows.forEach((r) => {
+        r.f = totalN > 0 ? r.n / totalN : 0;
+        r.bla = bla(r.n, r.t1, r.tn);
+      });
+      rows.sort((x, y) => y.f - x.f || y.n - x.n);
+      rows.forEach((r, i) => { r.rank = i + 1; });
+      this.profileList = rows;
+    } else {
+      this.profileList = baseRows;
+    }
+
+    this.prof = new Map();
+    this.profByName = new Map();
+    this.profileList.forEach((row) => {
+      if (row.a >= 0) this.prof.set(row.a, row);
+      this.profByName.set(row.name, row);
+    });
+
+    this.heard = new Set(this.u.heard);
+    plays.forEach((pl) => { if (pl.j != null) this.heard.add(pl.j); });
+    this.simDay = day;
+    this.appliedPlays = plays.length;
+    this._recs = null;
+    this._ev = null;
+    return this;
+  };
 
   Listener.prototype.features = function (j) {
     const db = K.db, a = db.catalog.a[j], p = this.prof.get(a);
@@ -103,7 +163,7 @@
     if (!this._ev) this._ev = [...this.events.keys()].map((j) => this.song(j)).sort((x, y) => y.s - x.s);
     return this._ev;
   };
-  Listener.prototype.topArtists = function (n = 12) { return this.u.profile.slice(0, n).map((p) => this.profByName.get(p[0])); };
+  Listener.prototype.topArtists = function (n = 12) { return this.profileList.slice(0, n); };
 
   // display rule, not part of the model: songs by one artist share three of four signals, so they tie on S
   function diverse(list, cap) {
@@ -112,9 +172,56 @@
     return list.filter((s) => { const n = seen.get(s.a) || 0; seen.set(s.a, n + 1); return n < cap; });
   }
 
+  function snapshotAt(u, asOfDay, plays, cap = 2, limit = 30) {
+    const tmp = new Listener(u);
+    tmp.sync(asOfDay, plays);
+    return diverse(tmp.recommend(), cap).slice(0, limit).map((s) => s.j);
+  }
+
+  // Daily Discover: 30 songs; stays identical across days unless at least 1 new play occurred before today
+  function daily(L) {
+    const day = K.store.simDay();
+    const eligible = K.store.playsBeforeDay(day);
+    const cache = K.store.dailyCache();
+    const needsRefresh = !cache || !Array.isArray(cache.ids) || !cache.ids.length
+      || (day > cache.day && eligible.length > cache.playCount);
+    if (needsRefresh) {
+      L.sync(day, eligible);
+      const recs = diverse(L.recommend(), 2).slice(0, 30);
+      const next = { day, playCount: eligible.length, ids: recs.map((s) => s.j) };
+      K.store.setDailyCache(next);
+      return { songs: recs, day, updatedDay: day, playCount: eligible.length, updated: !!cache, locked: false };
+    }
+    const songs = cache.ids.map((j) => L.song(j));
+    return { songs, day, updatedDay: cache.day, playCount: cache.playCount, updated: false, locked: day > cache.day };
+  }
+
+  // Weekly Finds: 30 songs; refreshes on a new week (day 7, 14, ...) only if at least 1 new play occurred before that week
+  function weekly(L) {
+    const day = K.store.simDay();
+    const week = Math.floor(day / 7);
+    const weekStart = week * 7;
+    const eligible = K.store.playsBeforeDay(weekStart);
+    const cache = K.store.weeklyCache();
+    const needsRefresh = !cache || !Array.isArray(cache.ids) || !cache.ids.length
+      || (week > cache.week && eligible.length > cache.playCount);
+    if (needsRefresh) {
+      const ids = week === 0 && day === 0
+        ? diverse(L.recommend(), 2).slice(0, 30).map((s) => s.j)
+        : snapshotAt(L.u, weekStart, eligible, 2, 30);
+      const next = { week, weekStart, playCount: eligible.length, ids };
+      K.store.setWeeklyCache(next);
+      return { songs: ids.map((j) => L.song(j)), day, week, updatedWeek: week, nextWeekDay: (week + 1) * 7, playCount: eligible.length, updated: !!cache, locked: false };
+    }
+    const songs = cache.ids.map((j) => L.song(j));
+    return { songs, day, week, updatedWeek: cache.week, nextWeekDay: (week + 1) * 7, playCount: cache.playCount, updated: false, locked: week > cache.week };
+  }
+
   const cache = new Map();
   K.engine = {
     diverse,
+    daily,
+    weekly,
     listener(u) { if (!cache.has(u.id)) cache.set(u.id, new Listener(u)); return cache.get(u.id); }
   };
 })();

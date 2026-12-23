@@ -15,7 +15,10 @@
   }
 
   function discRow(L) {
-    const recs = K.engine.diverse(L.recommend().filter((s) => pass(filter, s)), 2).slice(0, 30);
+    const daily = K.engine.daily(L);
+    const recs = filter === "all"
+      ? daily.songs
+      : K.engine.diverse(L.recommend().filter((s) => pass(filter, s)), 2).slice(0, 30);
     K.ui.list("disc", recs);
     return recs.length ? recs.map((s, i) => K.song.card(s, "disc", i)).join("") : K.ui.empty(t("home.emptyFilter"));
   }
@@ -45,26 +48,34 @@
     K.ui.list("replay", replay);
     const quick = [
       { href: "#/playlist/disukai", n: t("liked") },
+      { href: "#/playlist/harian", n: t("daily") },
       { href: "#/playlist/temukan", n: t("weekly") },
-      ...top.slice(0, 4).map((a) => ({ href: artistHref(a.name), n: a.name })),
+      ...top.slice(0, 3).map((a) => ({ href: artistHref(a.name), n: a.name })),
       { href: "#/evaluasi", n: t("home.quick.eval") },
       { href: "#/profil", n: t("home.quick.profile") }
     ];
     const who = [m.country, m.age && t("age", { n: m.age })].filter(Boolean).map(esc).join(" · ");
+    const daily = K.engine.daily(L);
+    const todayN = K.store.playsOnDay(daily.day).length;
+    const dailySub = daily.day === 0
+      ? t("home.disc.sub")
+      : daily.locked
+        ? t("home.disc.same", { d: daily.day, from: daily.updatedDay })
+        : t("home.disc.updated", { d: daily.day, n: daily.playCount });
 
     main.innerHTML = `
       <div class="chips" role="group" aria-label="${esc(t("home.chips"))}">${FILTERS.map((f) => `<button class="chip" type="button" data-act="home-filter" data-f="${f}" aria-pressed="false">${t("home.f." + f)}</button>`).join("")}</div>
       <h1 class="greet">${greet()}, ${esc(m.id)}</h1>
-      <p class="lede">${who}${who ? " · " : ""}${t("home.lede", { a: L.u.profile.length, n: int(recs.length) })}</p>
+      <p class="lede">${who}${who ? " · " : ""}${t("home.lede", { a: L.profileList.length, n: int(recs.length) })}</p>
       ${notice(L)}
       <div class="quick">${quick.map((q) => `<a class="quick__item" href="${q.href}">${cover(q.n, "", q.n)}<span>${esc(q.n)}</span></a>`).join("")}</div>
 
       <section class="shelf shelf--discover" aria-labelledby="disc-h">
         <div class="shelf__head">
           <div>
-            <p class="eyebrow">${icon("spark")}${t("home.disc.eyebrow")}</p>
+            <p class="eyebrow">${icon("spark")}${t("home.disc.eyebrow")} · ${t("sim.day", { d: daily.day, date: K.ui.fmtDate(K.db.t0 + daily.day) })}</p>
             <h2 id="disc-h">${t("home.disc.h")}</h2>
-            <p class="shelf__sub">${t("home.disc.sub")}</p>
+            <p class="shelf__sub">${dailySub} <span class="sim-inline" id="sim-today-note">${todayN ? t("sim.todayNote", { n: todayN, next: daily.day + 1 }) : ""}</span></p>
           </div>
           ${K.song.scrollNav()}
         </div>

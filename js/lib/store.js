@@ -1,4 +1,4 @@
-// Per-listener library in localStorage: likes, own playlists, followed artists.
+// Per-listener library and realtime simulation state in localStorage: likes, playlists, follows, simulated day, plays, and Daily/Weekly snapshots.
 (function () {
   const K = (window.KAPSEL = window.KAPSEL || {});
   const KEY = "putarra:v1";
@@ -14,7 +14,14 @@
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (err) { console.warn("store not saved", err); }
     subs.forEach((f) => f());
   }
-  const lib = () => (state.per[state.user] = state.per[state.user] || { liked: [], playlists: [], follows: [] });
+  const lib = () => {
+    const L = (state.per[state.user] = state.per[state.user] || { liked: [], playlists: [], follows: [] });
+    if (typeof L.simDay !== "number" || L.simDay < 0) L.simDay = 0;
+    if (!Array.isArray(L.plays)) L.plays = [];
+    if (!("daily" in L)) L.daily = null;
+    if (!("weekly" in L)) L.weekly = null;
+    return L;
+  };
   const ref = (s) => (s.j != null ? { t: s.t, a: s.a, j: s.j } : { t: s.t, a: s.a });
   const same = (a, b) => a.t === b.t && a.a === b.a;
 
@@ -56,7 +63,48 @@
 
     follows() { return lib().follows; },
     isFollowing(a) { return lib().follows.includes(a); },
-    toggleFollow(a) { const L = lib(); L.follows = store.isFollowing(a) ? L.follows.filter((x) => x !== a) : [...L.follows, a]; save(); }
+    toggleFollow(a) { const L = lib(); L.follows = store.isFollowing(a) ? L.follows.filter((x) => x !== a) : [...L.follows, a]; save(); },
+
+    // realtime day simulation & play history (per listener)
+    simDay() { return lib().simDay; },
+    setSimDay(d) {
+      const next = Math.max(0, Math.min(3650, Math.floor(Number(d) || 0)));
+      const L = lib();
+      if (next === L.simDay) return false;
+      if (next < L.simDay) {
+        // moving backwards: drop future plays & stale snapshots so they rebuild cleanly for the chosen day
+        L.plays = L.plays.filter((p) => p.day <= next);
+        L.daily = null;
+        L.weekly = null;
+      }
+      L.simDay = next;
+      save();
+      return true;
+    },
+    advanceDays(delta) { return store.setSimDay(lib().simDay + delta); },
+    resetSim() {
+      const L = lib();
+      L.simDay = 0;
+      L.plays = [];
+      L.daily = null;
+      L.weekly = null;
+      save();
+    },
+    plays() { return lib().plays; },
+    playsOnDay(d = lib().simDay) { return lib().plays.filter((p) => p.day === d); },
+    playsBeforeDay(d = lib().simDay) { return lib().plays.filter((p) => p.day < d); },
+    logPlay(s) {
+      if (!s || !s.a) return null;
+      const L = lib();
+      const entry = { j: s.j != null ? s.j : null, t: s.t || "", a: s.a, day: L.simDay };
+      L.plays.push(entry);
+      save();
+      return entry;
+    },
+    dailyCache() { return lib().daily; },
+    setDailyCache(obj) { lib().daily = obj; save(); },
+    weeklyCache() { return lib().weekly; },
+    setWeeklyCache(obj) { lib().weekly = obj; save(); }
   };
   K.store = store;
 })();

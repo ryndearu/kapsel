@@ -10,6 +10,7 @@
     const item = (href, cov, name, sub) => `<a class="side__item${cur === href ? " is-on" : ""}" href="${href}">${cov}<span><b>${esc(name)}</b><small>${esc(sub)}</small></span></a>`;
     $("#side-playlists").innerHTML = [
       item("#/playlist/disukai", `<span class="side__cover side__cover--liked">${icon("heart")}</span>`, t("liked"), t("side.playlist.sub", { n: K.store.liked().length })),
+      item("#/playlist/harian", `<span class="side__cover side__cover--daily">${icon("spark")}</span>`, t("daily"), t("side.daily.sub")),
       item("#/playlist/temukan", `<span class="side__cover side__cover--disc">${icon("spark")}</span>`, t("weekly"), t("side.weekly.sub")),
       ...pls.map((p) => item(`#/playlist/${p.id}`, cover(p.name, "", p.id, "side__cover"), p.name, t("side.playlist.sub", { n: p.songs.length })))
     ].join("");
@@ -27,7 +28,29 @@
     const m = K.data.meta(K.store.userId);
     $("#avatar").textContent = m.id.slice(-3);
     $("#avatar").setAttribute("aria-label", t("account.label", { id: m.id }));
-    $("#asof").textContent = t("asof", { date: K.ui.fmtDate(K.db.t0) });
+    const day = K.store.simDay();
+    const todayPlays = K.store.playsOnDay(day).length;
+    const totalPlays = K.store.plays().length;
+    const dateStr = K.ui.fmtDate(K.db.t0 + day);
+    $("#asof").innerHTML = esc(t("sim.day", { d: day, date: dateStr })) + (todayPlays ? `<span class="simbar__dot" title="${esc(t("sim.queued", { n: todayPlays }))}">+${todayPlays}</span>` : "");
+    const rst = $("#sim-reset");
+    if (rst) rst.hidden = day === 0 && totalPlays === 0;
+    const sideSim = $("#side-sim");
+    if (sideSim) {
+      sideSim.innerHTML = `
+        <div class="side__sim-head">
+          <span class="side__sim-lbl">${t("sim.side.title")}</span>
+          <button class="simbar__icon" type="button" data-act="sim-reset" aria-label="${esc(t("sim.reset"))}" title="${esc(t("sim.reset"))}"${day === 0 && totalPlays === 0 ? " disabled" : ""}>${icon("reset")}</button>
+        </div>
+        <button class="side__sim-day" type="button" data-act="sim-set" title="${esc(t("sim.set.title"))}">
+          <b>${esc(t("sim.day", { d: day, date: dateStr }))}</b>
+          <small class="${todayPlays ? "is-live" : ""}">${esc(todayPlays ? t("sim.side.queued", { n: todayPlays }) : t("sim.side.idle"))}</small>
+        </button>
+        <div class="side__sim-btns">
+          <button class="btn btn--accent btn--sm" type="button" data-act="sim-step" data-d="1">${t("sim.side.skip1")}</button>
+          <button class="btn btn--sm" type="button" data-act="sim-step" data-d="7">${t("sim.side.skip7")}</button>
+        </div>`;
+    }
     $$("[data-act=lang]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === K.i18n.lang));
     const recent = K.store.recent().filter((id) => id !== m.id);
     const sub = [m.country, m.age && t("age", { n: m.age })].filter(Boolean).join(" · ") || t("account.noinfo");

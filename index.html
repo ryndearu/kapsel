@@ -59,6 +59,7 @@
       <div class="side__head"><span data-i18n="side.playlists"></span><button class="icon-btn" type="button" data-act="new-playlist" data-i18n-attr="aria-label:playlist.create"><svg><use href="#i-plus"/></svg></button></div>
       <div id="side-playlists"></div>
     </div>
+    <section class="side__sim" id="side-sim" data-i18n-attr="aria-label:sim.label"></section>
   </aside>
 
   <header class="top">
@@ -67,7 +68,12 @@
       <input type="search" id="search" data-i18n-attr="placeholder:search.placeholder;aria-label:search.label" autocomplete="off">
     </form>
     <div class="top__right">
-      <span class="asof" id="asof"></span>
+      <div class="simbar" id="simbar" role="group" data-i18n-attr="aria-label:sim.label">
+        <button type="button" class="simbar__date" data-act="sim-set" id="asof" data-i18n-attr="title:sim.set.title"></button>
+        <button type="button" class="simbar__btn" data-act="sim-step" data-d="1" data-i18n="sim.nextDay" data-i18n-attr="title:sim.nextDay.title"></button>
+        <button type="button" class="simbar__btn" data-act="sim-step" data-d="7" data-i18n="sim.nextWeek" data-i18n-attr="title:sim.nextWeek.title"></button>
+        <button type="button" class="simbar__icon" data-act="sim-reset" id="sim-reset" data-i18n-attr="aria-label:sim.reset;title:sim.reset" hidden><svg><use href="#i-reset"/></svg></button>
+      </div>
       <div class="lang" role="group" data-i18n-attr="aria-label:lang.label">
         <button type="button" data-act="lang" data-lang="id" aria-pressed="false" lang="id">ID</button>
         <button type="button" data-act="lang" data-lang="en" aria-pressed="false" lang="en">EN</button>
