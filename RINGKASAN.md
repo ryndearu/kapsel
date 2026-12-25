@@ -20,11 +20,11 @@ Web app streaming musik yang mengurutkan lagu baru menurut kemungkinan lagu itu 
 
 | Halaman | Isi |
 |---|---|
-| Beranda | Semua lagu yang belum pernah didengar, diurutkan dari score tertinggi. Ada filter, artist favorit, lagu dari artist baru, dan Putar lagi. |
+| Beranda | Daily Discover (30 lagu, maksimal 2 per artist), lalu semua lagu yang belum pernah didengar, diurutkan dari score tertinggi. Ada filter, artist favorit, lagu dari artist baru, dan Putar lagi. |
 | Jelajahi | Kejutan dari artist baru, lagu baru dari artist yang dikenal, lagu yang baru muncul, artist populer, dan listener lain. |
 | Evaluation | Lagu baru yang benar-benar didengar listener, dibandingkan dengan urutan dari model. Ada NDCG@3, Precision@3, AUC, dan Accuracy dibanding random, serta pilihan "Hanya test data". |
 | Cara kerja | Alur method, empat signal, hitungan model langkah demi langkah dengan slider level, contoh hitungan tangan dari slide (user_000476), dan tabel hasil semua model. |
-| Library | Playlist, Lagu disukai, Weekly Finds, artist yang diikuti. |
+| Library | Playlist, Lagu disukai, Daily Discover, Weekly Finds, artist yang diikuti. |
 | Playlist, Artist, Cari, Listener, Profile | Halaman pendukung. Semua lagu juga diberi score untuk listener yang dipilih. |
 
 **Yang bisa dicoba:**
@@ -33,6 +33,19 @@ Web app streaming musik yang mengurutkan lagu baru menurut kemungkinan lagu itu 
 - Ganti listener lewat avatar di kanan atas atau halaman Listener. **"Listener acak"** hanya memilih 463 listener yang punya lagu baru, kecuali toggle "Acak juga listener tanpa lagu baru" dinyalakan.
 - Like, playlist, follow, listener yang dipilih, dan bahasa disimpan di browser, terpisah untuk tiap listener.
 - Player hanya tiruan, tidak ada file audio.
+- **Simulasi hari:** putar beberapa lagu, maju satu hari, lalu lihat Daily Discover berubah.
+
+## Simulasi hari
+
+Fitur debug untuk menunjukkan recommendation berubah mengikuti putaran. Hari 0 adalah 30 Mar 2009 (tanggal acuan data). Tombolnya ada di bar atas dan sidebar: maju +1 atau +7 hari, klik tanggal untuk memasukkan nomor hari (0–3650), atau reset. Di layar sempit (≤1023px), panel sidebar dan tombol +7 di bar atas disembunyikan.
+
+- Setiap lagu yang diputar (bukan pause/lanjut) dicatat pada hari itu dan baru dihitung **besoknya**.
+- Putaran mengubah profile listener: jumlah putaran (n), t₁, tₙ, affinity (porsi putaran), BLA, rank, dan daftar lagu yang sudah didengar. Semua halaman memberi score dengan profile ini.
+- Popularity, release date, batas level, embedding, dan bobot model tidak berubah (tidak ada training ulang).
+- Riwayat ikut menua mengikuti hari simulasi, jadi BLA turun walau tidak ada putaran baru.
+- **Daily Discover** disimpan sebagai daftar tetap; baru diperbarui di hari berikutnya kalau ada putaran baru.
+- **Weekly Finds** juga tetap; baru diperbarui di minggu baru (Hari 7, 14, …) kalau ada putaran dari sebelum minggu itu.
+- Disimpan di browser per listener. Mundur ke hari sebelumnya menghapus putaran setelah hari itu dan kedua daftar. Reset menghapus hari, putaran, dan daftar, bukan like atau playlist.
 
 ## Apa saja yang dikerjakan
 
@@ -231,9 +244,15 @@ Urutan kerja dari awal sampai akhir, termasuk masalah yang muncul dan cara menga
   - Script diperbaiki dan data dibuat ulang. Hasilnya 6.767 test, 21.657 training, dan 5.414 validation, cocok dengan notebook.
   - `db.js` (model dan bobot) tidak berubah sama sekali.
 
+### 9. Simulasi hari (PR #1)
+- Menambahkan simulasi hari, pencatatan putaran realtime, dan playlist **Daily Discover**; **Weekly Finds** sekarang mengikuti minggu simulasi (lihat "Simulasi hari").
+- File utama: `js/lib/engine.js` (`sync`, `daily`, `weekly`), `js/lib/store.js`, `js/app.js`, dan teks ID/EN.
+
 ## Catatan dan keterbatasan
 
 - Web memakai satu model (1 seed), jadi angka per listener bisa sedikit berbeda dari rata-rata 3 seed di tabel hasil.
 - Lagu dari artist yang sama sering punya score yang persis sama. Karena itu Beranda menampilkan maksimal 2 lagu per artist, dan Jelajahi 1 lagu per artist.
 - Release date hanya perkiraan: hari pertama lagu muncul di data.
+- Putaran simulasi tidak dipakai untuk training ulang, dan affinity-nya dihitung dari jumlah putaran.
+- Pengujian di bawah dilakukan sebelum fitur simulasi hari (PR #1) ditambahkan.
 - Semua halaman sudah diuji di browser tiruan. Halaman Cara kerja dan Evaluation juga sudah dicek di browser sungguhan (Helium), dan Cara kerja juga di ukuran HP. Halaman lain belum dicek di HP.
